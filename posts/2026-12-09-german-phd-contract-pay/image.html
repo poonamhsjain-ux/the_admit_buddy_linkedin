@@ -1,0 +1,86 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../tools/square.css">
+<style>
+.bars { display:flex; flex-direction:column; gap:8px; margin-top:6px; }
+.br { display:flex; align-items:center; gap:10px; font-size:15px; }
+.br .l { width:46px; font-weight:800; color:var(--ink); }
+.br .track { flex:1; height:27px; background:#f3eee6; border-radius:4px; }
+.br .fill { height:100%; border-radius:4px; color:#fff; font-weight:700; font-size:15px; display:flex; align-items:center; padding-left:9px; white-space:nowrap; }
+.note { font-size:13.5px; color:var(--muted); margin-top:7px; }
+.steps { display:grid; grid-template-columns: repeat(4, 1fr); gap:12px; }
+.step { display:flex; gap:9px; align-items:flex-start; font-size:15.5px; line-height:1.35; }
+.step .ico { --c: var(--red); }
+</style></head>
+<body><div class="canvas">
+
+<div class="top">
+  <div class="titles">
+    <div class="kicker">PhD in Germany</div>
+    <div class="title">What a German PhD<br>contract <span class="hl">actually pays</span></div>
+    <div class="sub">Two ads can both say <b>"E13"</b>. One pays about <b>2,380 euros</b>, the other <b>4,759 euros</b> a month.</div>
+  </div>
+  <svg class="starburst" viewBox="0 0 120 120">
+    <g transform="translate(60 60)">
+      <polygon fill="#C0392B" points="0.0,-56.0 8.0,-40.2 21.4,-51.7 22.8,-34.1 39.6,-39.6 34.1,-22.8 51.7,-21.4 40.2,-8.0 56.0,0.0 40.2,8.0 51.7,21.4 34.1,22.8 39.6,39.6 22.8,34.1 21.4,51.7 8.0,40.2 0.0,56.0 -8.0,40.2 -21.4,51.7 -22.8,34.1 -39.6,39.6 -34.1,22.8 -51.7,21.4 -40.2,8.0 -56.0,0.0 -40.2,-8.0 -51.7,-21.4 -34.1,-22.8 -39.6,-39.6 -22.8,-34.1 -21.4,-51.7 -8.0,-40.2"/>
+      <circle r="34" fill="#faf8f4"/>
+      <text y="1" text-anchor="middle" font-family="Playfair Display" font-style="italic" font-weight="800" font-size="22" fill="#1f1a17">E13</text>
+      <text y="19" text-anchor="middle" font-family="Inter" font-weight="700" font-size="11" fill="#C0392B">2026</text>
+    </g>
+  </svg>
+</div>
+
+<div class="grid">
+  <div class="card c-ink"><h2>The pay scale</h2><div class="body">
+    <ul class="ilist">
+      <li><span class="ico info">i</span><span><b>Universities</b> pay on the state scale <b>TV-L</b>. Doctoral posts are usually group <b>E13</b>.</span></li>
+      <li><span class="ico info">i</span><span><b>Max Planck</b> uses the federal scale <b>TVöD Bund</b>: usually <b>65% of E13</b>.</span></li>
+      <li><span class="ico ok">✓</span><span>Stage 1 moves to <b>Stage 2 after one year</b>. One year of relevant prior work can start you at Stage 2.</span></li>
+    </ul>
+  </div></div>
+
+  <div class="card c-red"><h2>The percentage is the real number</h2><div class="body">
+    <div style="font-size:15px"><b>TV-L E13, Stage 1, gross per month:</b></div>
+    <div class="bars">
+      <div class="br"><span class="l">50%</span><div class="track"><div class="fill" style="width:50%;background:#9a8f86">≈ €2,380</div></div></div>
+      <div class="br"><span class="l">65%</span><div class="track"><div class="fill" style="width:65%;background:#c77a5f">≈ €3,094</div></div></div>
+      <div class="br"><span class="l">75%</span><div class="track"><div class="fill" style="width:75%;background:#b5533d">≈ €3,570</div></div></div>
+      <div class="br"><span class="l">100%</span><div class="track"><div class="fill" style="width:100%;background:var(--red)">€4,759</div></div></div>
+    </div>
+    <div class="note">Table valid 1 April to 31 December 2026. Gross, before tax and insurance.</div>
+  </div></div>
+
+  <div class="card c-navy"><h2>What the DFG suggests by field</h2><div class="body">
+    <table>
+      <tr><th>Field (DFG-funded posts)</th><th>Contract size</th></tr>
+      <tr><td>Engineering, CS, materials</td><td><b>up to 100%</b></td></tr>
+      <tr><td>Physics, mathematics</td><td>usually up to 75%</td></tr>
+      <tr><td>Chemistry</td><td>usually 67%</td></tr>
+      <tr><td>Life sciences, most humanities</td><td>usually 65%</td></tr>
+    </table>
+    <div class="note">DFG guideline form 55.02. Guideline, not a law.</div>
+  </div></div>
+
+  <div class="card c-green"><h2>Gross is not net</h2><div class="body">
+    <ul class="ilist">
+      <li><span class="ico no">✕</span><span>A contract is a <b>job</b>: income tax and social insurance come off the top.</span></li>
+      <li><span class="ico ok">✓</span><span>In return you get <b>health, pension, unemployment and care insurance</b> through your employer.</span></li>
+      <li><span class="ico ok">✓</span><span>A part-time percentage is a <b>contract size</b>, not a promise about your hours in the lab.</span></li>
+    </ul>
+  </div></div>
+</div>
+
+<div class="card c-mustard light"><h2>How to read any German PhD offer</h2><div class="body">
+  <div class="steps">
+    <div class="step"><span class="ico num">1</span><span>Find the <b>group</b>: E13, TV-L or TVöD</span></div>
+    <div class="step"><span class="ico num">2</span><span>Find the <b>percentage</b>: 50, 65, 75 or 100</span></div>
+    <div class="step"><span class="ico num">3</span><span>Multiply the <b>current official table</b> by it</span></div>
+    <div class="step"><span class="ico num">4</span><span>Ask which <b>stage</b> you start at, and the <b>duration</b></span></div>
+  </div>
+</div></div>
+
+<div class="spacer"></div>
+<div class="banner">
+  <svg width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="none" stroke="#f2b8ae" stroke-width="2.5"/><text x="22" y="30" text-anchor="middle" font-family="Playfair Display" font-style="italic" font-weight="800" font-size="24" fill="#f2b8ae">€</text></svg>
+  <div><div class="t1">Same pay group. Up to 2,380 euros a month apart.</div><div class="t2">Read the percentage, the stage and the duration before you say yes.</div></div>
+</div>
+<div class="tags"><span>#PhDAbroad</span><span>#StudyInGermany</span><span>#FundedPhD</span><span>#PhDLife</span><span class="brand">The Admit Buddy</span></div>
+</div></body></html>
