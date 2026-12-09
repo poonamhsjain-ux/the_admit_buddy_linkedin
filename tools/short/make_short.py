@@ -263,7 +263,7 @@ def main(folder):
     scenes = spec["scenes"]
     for sc in scenes:
         for key in ("caption", "voice"):
-            if "—" in sc[key]:
+            if chr(0x2014) in sc[key]:
                 sys.exit(f"em dash found in {key}: {sc[key]}")
     sels = [s["selector"] for s in scenes if s.get("selector") and s["selector"] != "FULL"]
     found = boxes_from_html(folder / "image.html", sels) if sels else {}
