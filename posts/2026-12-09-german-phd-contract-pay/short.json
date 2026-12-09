@@ -1,0 +1,36 @@
+{
+  "kicker": "PhD in Germany",
+  "scenes": [
+    {"selector": "FULL",
+     "caption": "Two PhD offers can both say E13.",
+     "voice": "Okay. So you got a PhD offer from Germany, and it says E thirteen."},
+    {"selector": ".top",
+     "caption": "One pays about 2,380 euros a month. The other pays 4,759.",
+     "voice": "Here's the thing. One E thirteen contract pays about two thousand three hundred and eighty euros a month. Another one? Four thousand seven hundred and fifty nine."},
+    {"selector": ".grid > .card:nth-child(1)",
+     "caption": "Universities pay on TV-L. Max Planck uses TVöD Bund.",
+     "voice": "Universities pay on the state scale. Max Planck usually pays sixty five percent of it."},
+    {"selector": ".grid > .card:nth-child(2)",
+     "caption": "The percentage on your contract is the real number.",
+     "voice": "So the number that really matters... is the percentage on your contract."},
+    {"selector": ".grid > .card:nth-child(3)",
+     "caption": "The DFG suggests a contract size by field.",
+     "voice": "And for D F G funded posts, that depends on your field."},
+    {"selector": ".grid > .card:nth-child(4)",
+     "caption": "Gross is not net. But you get full social insurance.",
+     "voice": "Oh, and remember. That's gross, not net. But you do get health and pension cover."},
+    {"selector": ".canvas > .card.light",
+     "caption": "Four steps to read any German PhD offer.",
+     "voice": "So before you say yes, check four things. The group. The percentage. Your stage. And the duration."},
+    {"selector": ".banner",
+     "caption": "Check the percentage, the stage and the duration.",
+     "voice": "Same pay group. Up to two thousand three hundred and eighty euros apart."},
+    {"selector": "FULL",
+     "caption": "Save this for your application season.",
+     "voice": "Save this for your application season. And follow The Admit Buddy for more."}
+  ],
+  "youtube": {
+    "title": "German PhD salary: why two E13 offers pay 2,380 vs 4,759 euros #Shorts",
+    "description": "Two German PhD offers can both say \"E13\". One pays about 2,380 euros a month, the other 4,759. The difference is the percentage on your contract.\n\nIn this Short:\n1. TV-L vs TVöD Bund (universities vs Max Planck)\n2. Why the contract percentage is the real number\n3. What the DFG suggests by field\n4. Gross is not net\n5. Four things to check before you accept any offer\n\nFigures: TV-L E13, Stage 1, gross per month, table valid 1 April to 31 December 2026.\n\nComparing two offers? Book a free call: https://topmate.io/the_admit_buddy\n\nThe Admit Buddy helps students get funded PhD and Masters admits in Europe and the US.\n\n#Shorts #PhDinGermany #StudyInGermany #PhDAbroad #FundedPhD #GermanyPhDSalary #StudyAbroad"
+  }
+}

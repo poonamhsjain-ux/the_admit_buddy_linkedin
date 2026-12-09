@@ -20,8 +20,9 @@ Never post to channel 6b18c63b5ead0a865d65d0c7 (Puja's personal profile) from th
 1. Never use an em dash anywhere: post text, image text, commit messages, messages to Puja.
    Check post.md and image.html before posting; the count must be 0.
 2. Never publish text without its image. Never publish a half-checked image.
-3. One post per day. If posted.csv already has a row for today's IST date with status
-   scheduled or posted, stop.
+3. One post per day. If posted.csv already has a LinkedIn row for today's IST date with
+   status scheduled or posted, skip to the YouTube Short section: do it only if there is
+   no "YT:" row for today yet, otherwise stop.
 4. Every number, deadline, stipend, fee and requirement must be verified the same day
    on the OFFICIAL source (university, funding body, embassy or government page). If not
    confirmed, leave it out. A wrong deadline costs a student an application.
@@ -109,7 +110,80 @@ renders the same.
    Before 18:00 IST: mode customScheduled, dueAt <today>T18:00:00+05:30.
    At or after 18:00 IST: mode shareNow.
 6. Append to posted.csv: date,folder,title,buffer_post_id,status. Commit and push.
-7. Message Puja one line: title and scheduled time.
+7. Do the YouTube Short (next section).
+8. Message Puja one line: title, scheduled time, and whether the YouTube Short is scheduled.
+
+## YouTube Short (same post, same day, same time)
+
+Every LinkedIn post also goes to the YouTube channel "The Admit Buddy" as a narrated
+Short, made from the same image. Do this only AFTER the LinkedIn post is scheduled.
+If any YouTube step fails, the LinkedIn post stays as it is: log the YouTube failure,
+push, tell Puja, and do not retry more than once.
+
+| What | Value |
+|---|---|
+| Buffer channel (YouTube "The Admit Buddy") | 6b18fbbf5ead0a865d68c1fa |
+| Raw video URL | https://raw.githubusercontent.com/poonamhsjain-ux/the_admit_buddy_linkedin/main/posts/<folder>/video.mp4 |
+| Reference | posts/2026-12-09-german-phd-contract-pay/short.json (the approved style) |
+
+### 1. Write posts/<folder>/short.json
+Same shape as the reference. 7 to 9 scenes:
+- First scene "FULL": the hook (the misconception the post opens with).
+- One scene per section of the image, in reading order, using CSS selectors from
+  image.html. Explainer posts: ".top", ".grid > .card:nth-child(1)" to "(4)",
+  ".canvas > .card.light", ".banner". Resource posts: ".tip", ".items > .item:nth-child(N)"
+  (group to at most 5 item scenes; pick the strongest items), ".bottom".
+- Last scene "FULL": the CTA ("Save this...", "Book a free call...", or "Follow The Admit Buddy").
+- "kicker": 2 to 4 words, e.g. "PhD in Germany", "Free resources", "Funded Masters".
+
+Voice lines (this is what makes it sound human, not read out):
+- Spoken, like a senior explaining to a junior. Contractions ("here's", "that's"),
+  openers like "Okay. So...", "Here's the thing.", "Oh, and remember.", questions
+  ("Another one?"), and "..." before the key point.
+- One idea per line, short sentences, 8 to 25 words per scene.
+- Write numbers as words ("two thousand three hundred and eighty euros", "sixty five percent"),
+  spell acronyms with spaces ("D F G", "E thirteen", "I E L T S"), never read out URLs
+  ("the link is in the description").
+- Every number said must match the image and post.md exactly.
+Captions: the on-screen line, max about 60 characters, digits allowed ("2,380 euros").
+No em dash anywhere in short.json.
+
+### 2. Build the video
+   pip install --break-system-packages -r tools/short/requirements.txt  (if imports fail)
+   python3 tools/short/make_short.py posts/<folder>
+This writes posts/<folder>/video.mp4 (voice af_bella, the approved "voice D", plus the soft
+piano music). It must print OK and be at most 60 seconds; if it says TOO LONG, cut voice
+lines and rerun. Check 4 frames:
+   for s in 3 15 30 45; do ffmpeg -loglevel error -y -ss $s -i posts/<folder>/video.mp4 -frames:v 1 /tmp/f$s.png; done
+and open them with Read: the highlighted section must match the caption, nothing cut off.
+
+### 3. YouTube title, description, hashtags (put them in short.json under "youtube")
+- title: catchy and searchable, max 90 characters, ends with " #Shorts".
+  Lead with the search phrase students type ("German PhD salary", "DAAD scholarship",
+  "Blocked account 2027", "Free IELTS prep") then the hook or a number.
+  Patterns: "<topic>: <surprising fact> #Shorts", "<number> <things> every <audience> must
+  know #Shorts", "Stop doing <mistake> in your <application> #Shorts". No clickbait that the
+  video does not deliver, no all caps, no emojis.
+- description: 2-line hook, "In this Short:" numbered list of the scenes, a line with the
+  source or validity of any figures, the CTA with https://topmate.io/the_admit_buddy, one
+  line about The Admit Buddy, then hashtags. Resource posts: list every resource name with
+  its full https link (links are not clickable in Shorts but are in the description view).
+- hashtags (last line of description): #Shorts plus 5 to 7 from: #PhDinGermany
+  #StudyInGermany #PhDAbroad #FundedPhD #StudyAbroad #MastersAbroad #DAAD #PhDinUSA
+  #IndianStudents #ScholarshipsForIndianStudents, plus 1 topic-specific tag.
+
+### 4. Publish
+1. Commit short.json and video.mp4; push. Wait until the raw video URL returns 200.
+2. Buffer upload_asset: organization above, raw video URL, name video.mp4. Poll list_assets
+   until status is ready.
+3. Buffer create_post: channel 6b18fbbf5ead0a865d68c1fa, schedulingType automatic,
+   text = youtube.description, assets [{video: {id}}],
+   metadata.youtube = {type: "short", title: youtube.title, categoryId: "27",
+   privacy: "public", madeForKids: false, notifySubscribers: true, embeddable: true},
+   same mode and dueAt as the LinkedIn post (customScheduled <today>T18:00:00+05:30,
+   or shareNow at or after 18:00 IST).
+4. Append a row to posted.csv: date,folder,"YT: <title>",buffer_post_id,status
+   (status "youtube scheduled 18:00 IST" or "youtube failed: <reason>"). Commit and push.
 
 ## Files in this repo
 
@@ -120,3 +194,5 @@ renders the same.
 - posted.csv: log
 - style-references/: drop the brand's best-performing images here; look at them before designing
 - tools/: render.py, bold.py, square.css, handwritten.css, fonts/
+- tools/short/: make_short.py (image to narrated YouTube Short), requirements.txt
+- posts/<folder>/short.json and video.mp4: the YouTube Short for that post
