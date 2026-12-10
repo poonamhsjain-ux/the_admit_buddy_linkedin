@@ -1,0 +1,54 @@
+{
+  "kicker": "Free resources",
+  "scenes": [
+    {
+      "selector": "FULL",
+      "caption": "Searched one site and found no funded PhDs?",
+      "voice": "Okay. So you searched one website and decided there's no funded PhD in your field?"
+    },
+    {
+      "selector": ".tip",
+      "caption": "There is no single central list of PhD openings in Germany.",
+      "voice": "Here's the thing. There's no single central list of PhD openings in Germany."
+    },
+    {
+      "selector": ".items > .item:nth-child(1)",
+      "caption": "1. DAAD PhDGermany + International Programmes",
+      "voice": "Start with D A A D. Their PhD Germany database lists positions aimed at international applicants."
+    },
+    {
+      "selector": ".items > .item:nth-child(2)",
+      "caption": "2. Research in Germany: structured PhD programmes",
+      "voice": "Want a structured program? Research in Germany points you to Max Planck schools and D F G groups."
+    },
+    {
+      "selector": ".items > .item:nth-child(3)",
+      "caption": "3. GERiT: German institutes and their job ads",
+      "voice": "GERiT lets you find German research institutes... and their job ads."
+    },
+    {
+      "selector": ".items > .item:nth-child(4)",
+      "caption": "4. EURAXESS: filter to R1",
+      "voice": "On EURAXESS, filter to R one. That means first stage, PhD level."
+    },
+    {
+      "selector": ".items > .item:nth-child(5)",
+      "caption": "5. FindAPhD: look for the Funded label",
+      "voice": "And on Find A PhD, look for projects marked funded."
+    },
+    {
+      "selector": ".bottom",
+      "caption": "Start with EURAXESS and PhDGermany. Check weekly.",
+      "voice": "Oh, and remember. Check EURAXESS and PhD Germany every week."
+    },
+    {
+      "selector": "FULL",
+      "caption": "All seven links are in the description. Save this.",
+      "voice": "All seven links are in the description. Save this, and follow The Admit Buddy."
+    }
+  ],
+  "youtube": {
+    "title": "Funded PhD in Germany: 7 free sites to find positions #Shorts",
+    "description": "Searched one website and found no funded PhDs in your field? There is no single central list of PhD openings in Germany. Use two or three of these, then check each institute's own jobs page.\n\nIn this Short:\n1. Why one website is not enough\n2. DAAD PhDGermany and International Programmes\n3. Research in Germany: structured PhD programmes\n4. GERiT: German institutes and their job ads\n5. EURAXESS with the R1 filter\n6. FindAPhD and its Funded labels\n7. Where to start\n\nAll 7 links (each opened and checked on 10 December 2026):\n1. DAAD PhDGermany + International Programmes: https://daad.de/en/studying-in-germany/phd-studies-research/finding-a-phd-position/\n2. Research in Germany: https://research-in-germany.org/en/your-goal/phd/find-your-phd-position.html\n3. GERiT: https://www.gerit.org/en\n4. EURAXESS job search: https://euraxess.ec.europa.eu/jobs/search\n5. FindAPhD, Germany: https://www.findaphd.com/phds/phd.aspx?CID=DE\n6. Nature Careers, PhD positions in Europe: https://www.nature.com/naturecareers/moreterms/jobtype/101/europe/academia/\n7. jobs.ac.uk PhD studentships: https://jobs.ac.uk/search/phds\n\nNot sure where to apply? Book a free call: https://topmate.io/the_admit_buddy\n\nThe Admit Buddy helps students get funded PhD and Masters admits in Europe and the US.\n\n#Shorts #PhDinGermany #StudyInGermany #PhDAbroad #FundedPhD #DAAD #IndianStudents #PhDPositions"
+  }
+}
