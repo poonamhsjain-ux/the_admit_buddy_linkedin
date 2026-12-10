@@ -4,7 +4,7 @@ Used on alternate days. Take the first unchecked item, tick it when posted. Ever
 opened (WebFetch) on the day of posting and every number checked against the official page.
 Drop anything that is dead, paywalled or no longer free.
 
-- [ ] Funded PhD portals for Germany and Europe (DAAD PhDGermany, EURAXESS, academics.de, FindAPhD, Nature Careers, jobs.ac.uk)
+- [x] Funded PhD portals for Germany and Europe (DAAD PhDGermany, EURAXESS, academics.de, FindAPhD, Nature Careers, jobs.ac.uk)
 - [ ] Max Planck, Helmholtz and Leibniz graduate schools: where the official lists live
 - [ ] Scholarship databases that are actually free (DAAD database, Erasmus Mundus catalogue, Study in Holland/Nuffic, Study in Denmark)
 - [ ] Free IELTS and TOEFL prep from the test makers (British Council, IDP, ETS)
