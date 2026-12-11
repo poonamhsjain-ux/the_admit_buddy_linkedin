@@ -1,0 +1,54 @@
+{
+  "kicker": "Funding in Germany",
+  "scenes": [
+    {
+      "selector": "FULL",
+      "caption": "DAAD is not one scholarship with one deadline.",
+      "voice": "Okay. So most people think DAAD is one scholarship. It's not."
+    },
+    {
+      "selector": ".top",
+      "caption": "It's a family of programmes, each with its own deadline.",
+      "voice": "Here's the thing. It's a family of programmes, each with its own deadline for your country."
+    },
+    {
+      "selector": ".grid > .card:nth-child(1)",
+      "caption": "Full PhD in Germany: 1,300 euros a month, up to 4 years.",
+      "voice": "Full PhD in Germany? One thousand three hundred euros a month, for up to four years."
+    },
+    {
+      "selector": ".grid > .card:nth-child(2)",
+      "caption": "Research stay: 1,400 euros a month, 2 to 12 months.",
+      "voice": "PhD back home? A research stay grant pays one thousand four hundred a month, two to twelve months."
+    },
+    {
+      "selector": ".grid > .card:nth-child(3)",
+      "caption": "Degree under 6 years old. Under 15 months in Germany.",
+      "voice": "The rules. Your last degree, as a rule, under six years old. And under fifteen months lived in Germany."
+    },
+    {
+      "selector": ".grid > .card:nth-child(4)",
+      "caption": "Masters: 992 euros a month, depending on your country.",
+      "voice": "For a Masters, nine hundred and ninety two euros a month, depending on your country."
+    },
+    {
+      "selector": ".canvas > .card.light",
+      "caption": "Deadlines are set by your country of origin.",
+      "voice": "Oh, and remember. Your deadline depends on your country. Check the DAAD database."
+    },
+    {
+      "selector": ".banner",
+      "caption": "No supervisor, no doctoral application.",
+      "voice": "And the big one... no supervisor, no doctoral application."
+    },
+    {
+      "selector": "FULL",
+      "caption": "Save this for your application season.",
+      "voice": "Save this for your application season. And follow The Admit Buddy."
+    }
+  ],
+  "youtube": {
+    "title": "DAAD scholarship explained: 1,300 euros a month for a PhD in Germany #Shorts",
+    "description": "Most applicants think DAAD is one scholarship with one deadline. It is a family of programmes, each with its own rules and its own deadline for your country.\n\nIn this Short:\n1. Full PhD in Germany: 1,300 euros a month, up to 4 years\n2. Research stay during your PhD: 1,400 euros a month, 2 to 12 months\n3. Who can apply: degree age, doctorate start, time lived in Germany\n4. Masters study scholarships: 992 euros a month\n5. When to apply: deadlines depend on your country of origin\n6. Why you need a supervisor first\n\nFigures: DAAD scholarship database and DAAD scholarship overview, checked 11 December 2026. The 1,400 euro rate is for Research Grants in Germany with funding starting in 2027. Always check the call for your country:\nhttps://daad.de/en/studying-in-germany/scholarships/daad-scholarships/\n\nPlanning a DAAD application? Book a free call: https://topmate.io/the_admit_buddy\n\nThe Admit Buddy helps students get funded PhD and Masters admits in Europe and the US.\n\n#Shorts #DAAD #PhDinGermany #StudyInGermany #FundedPhD #ScholarshipsForIndianStudents #PhDAbroad #DAADScholarship"
+  }
+}
