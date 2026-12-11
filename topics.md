@@ -4,7 +4,7 @@ The daily run takes the first unchecked item and ticks it after posting. Puja ca
 add or delete freely. Every number must be checked on the official page on the day of posting.
 
 - [x] What a German PhD contract actually pays (TV-L E13, 50% to 100% contracts, net vs gross)
-- [ ] How DAAD scholarships actually work (research grants vs study scholarships, who can apply, when)
+- [x] How DAAD scholarships actually work (research grants vs study scholarships, who can apply, when)
 - [ ] IMPRS and graduate schools vs the individual doctorate in Germany
 - [ ] How to read a German PhD job ad (Stellenausschreibung, TV-L, Befristung, Kennziffer)
 - [ ] The German blocked account: what it is, the current monthly amount, who needs it

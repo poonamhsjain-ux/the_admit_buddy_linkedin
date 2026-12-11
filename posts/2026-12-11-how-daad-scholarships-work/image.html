@@ -1,0 +1,83 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../tools/square.css">
+<style>
+.note { font-size:13.5px; color:var(--muted); margin-top:7px; }
+.money { display:flex; align-items:baseline; gap:8px; margin-bottom:8px; }
+.money .big { font-size:38px; }
+.money span.u { font-size:15px; font-weight:600; color:var(--muted); }
+.steps { display:grid; grid-template-columns: repeat(4, 1fr); gap:12px; }
+.step { display:flex; gap:9px; align-items:flex-start; font-size:15.5px; line-height:1.35; }
+.step .ico { --c: var(--mustard); }
+</style></head>
+<body><div class="canvas">
+
+<div class="top">
+  <div class="titles">
+    <div class="kicker">Funding in Germany</div>
+    <div class="title">How DAAD scholarships<br><span class="hl">actually work</span></div>
+    <div class="sub">Not one scholarship with one deadline. A <b>family of programmes</b>, each with its own rules and <b>a deadline for your country</b>.</div>
+  </div>
+  <svg class="starburst" viewBox="0 0 120 120">
+    <g transform="translate(60 60)">
+      <polygon fill="#C0392B" points="0.0,-56.0 8.0,-40.2 21.4,-51.7 22.8,-34.1 39.6,-39.6 34.1,-22.8 51.7,-21.4 40.2,-8.0 56.0,0.0 40.2,8.0 51.7,21.4 34.1,22.8 39.6,39.6 22.8,34.1 21.4,51.7 8.0,40.2 0.0,56.0 -8.0,40.2 -21.4,51.7 -22.8,34.1 -39.6,39.6 -34.1,22.8 -51.7,21.4 -40.2,8.0 -56.0,0.0 -40.2,-8.0 -51.7,-21.4 -34.1,-22.8 -39.6,-39.6 -22.8,-34.1 -21.4,-51.7 -8.0,-40.2"/>
+      <circle r="34" fill="#faf8f4"/>
+      <text y="3" text-anchor="middle" font-family="Playfair Display" font-style="italic" font-weight="800" font-size="20" fill="#1f1a17">DAAD</text>
+      <text y="19" text-anchor="middle" font-family="Inter" font-weight="700" font-size="10" fill="#C0392B">EXPLAINED</text>
+    </g>
+  </svg>
+</div>
+
+<div class="grid">
+  <div class="card c-red"><h2>Full PhD in Germany</h2><div class="body">
+    <div class="money"><span class="big">€1,300</span><span class="u">a month, up to 4 years</span></div>
+    <ul class="ilist">
+      <li><span class="ico info">i</span><span>"Research Grants: <b>Doctoral Programmes in Germany</b>"</span></li>
+      <li><span class="ico ok">✓</span><span>First award up to <b>one year</b>, extended after review</span></li>
+      <li><span class="ico ok">✓</span><span>Needs a <b>supervisor</b> or a place in a structured programme</span></li>
+    </ul>
+  </div></div>
+
+  <div class="card c-navy"><h2>Research stay during your PhD</h2><div class="body">
+    <div class="money"><span class="big" style="color:var(--navy)">€1,400</span><span class="u">a month, 2 to 12 months</span></div>
+    <ul class="ilist">
+      <li><span class="ico info">i</span><span>"<b>Research Grants in Germany</b>", calls for funding from 2027</span></li>
+      <li><span class="ico ok">✓</span><span>For PhD students doing their doctorate <b>outside Germany</b></span></li>
+      <li><span class="ico no">✕</span><span>Not for a doctorate done entirely in Germany</span></li>
+    </ul>
+  </div></div>
+
+  <div class="card c-ink"><h2>Who can apply (doctoral programmes)</h2><div class="body">
+    <table>
+      <tr><th>Rule</th><th>Limit</th></tr>
+      <tr><td>Degree by funding start</td><td><b>Masters</b> (rarely Bachelors)</td></tr>
+      <tr><td>Last degree, as a rule</td><td>max <b>6 years</b> old</td></tr>
+      <tr><td>Doctorate already started</td><td>max <b>3 years</b> ago</td></tr>
+      <tr><td>Lived in Germany</td><td>max <b>15 months</b></td></tr>
+    </table>
+    <div class="note">All counted at the application deadline, unless stated.</div>
+  </div></div>
+
+  <div class="card c-green"><h2>Masters and the extras</h2><div class="body">
+    <ul class="ilist">
+      <li><span class="ico info">i</span><span><b>Study scholarships</b> for a Masters: <b>€992 a month</b>. Which ones you can apply to depends on your country.</span></li>
+      <li><span class="ico ok">✓</span><span>Doctoral grant extras: insurance, travel allowance, <b>€460 a year</b> research allowance</span></li>
+      <li><span class="ico ok">✓</span><span>Plus rent subsidy and family allowance where they apply</span></li>
+    </ul>
+  </div></div>
+</div>
+
+<div class="card c-mustard light"><h2>When to apply</h2><div class="body">
+  <div class="steps">
+    <div class="step"><span class="ico num">1</span><span>DAAD updates deadlines each year in <b>Q2</b></span></div>
+    <div class="step"><span class="ico num">2</span><span>The application period opens in <b>June</b></span></div>
+    <div class="step"><span class="ico num">3</span><span>Your deadline depends on your <b>country of origin</b></span></div>
+    <div class="step"><span class="ico num">4</span><span>Find it in the <b>DAAD scholarship database</b></span></div>
+  </div>
+</div></div>
+
+<div class="spacer"></div>
+<div class="banner">
+  <svg width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="none" stroke="#f2b8ae" stroke-width="2.5"/><text x="22" y="30" text-anchor="middle" font-family="Playfair Display" font-style="italic" font-weight="800" font-size="24" fill="#f2b8ae">€</text></svg>
+  <div><div class="t1">No supervisor, no doctoral application.</div><div class="t2">Start talking to one months before your country's deadline.</div></div>
+</div>
+<div class="tags"><span>#PhDAbroad</span><span>#StudyInGermany</span><span>#DAAD</span><span>#FundedPhD</span><span class="brand">The Admit Buddy</span></div>
+</div></body></html>
