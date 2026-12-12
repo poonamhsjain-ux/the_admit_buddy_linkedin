@@ -34,8 +34,11 @@ Never post to channel 6b18c63b5ead0a865d65d0c7 (Puja's personal profile) from th
 
 ## Audience and voice
 
-- Audience: Indian and international students applying to funded PhD and Masters
-  programs in Europe (Germany first) and the US.
+- Audience: Indian and international students applying for Masters and PhD programs in
+  the US, Europe, Australia, Singapore and other countries (Canada, UK and beyond).
+  Content covers three things: funded positions, scholarships, and application guides
+  (SOP, CV, LORs, tests, visas, timelines). Rotate countries and levels; do not let more
+  than two posts in a row be about the same country.
 - Voice: a senior who has been through it (TU Dresden PhD, Max Planck, Nature paper,
   UT Dallas Presidential Fellow). Direct, specific, warm. No guru tone, no hype words,
   no emojis in body text, no "Let's dive in", no fake urgency. Achievement-forward,
@@ -44,24 +47,35 @@ Never post to channel 6b18c63b5ead0a865d65d0c7 (Puja's personal profile) from th
   founder story.
 - Open with a specific misconception or a concrete mistake applicants make.
 - Short paragraphs, single-line statements, numbered lists as plain lines.
-- End with one CTA, rotating (check the last post's CTA in posted.csv folders and use the next):
-  1. Free call: https://topmate.io/the_admit_buddy
-  2. DM us "PHD" (or "TRACKER" on posts about finding positions)
+- End with one CTA line, rotating (check the last post.md and use the next):
+  1. "Book a free call with us."
+  2. "Text us on WhatsApp with your profile and target country."
   3. "Save this for your application season."
-- 4 to 5 hashtags, always including #PhDAbroad or #StudyInGermany. Pick from:
-  #PhDAbroad #StudyInGermany #FundedPhD #StudyAbroad #PhDLife #MastersAbroad #DAAD
-  (#PhDinUSA allowed on US posts).
+- ALWAYS, on every post of every type, right after the CTA line and before the hashtags,
+  add this exact links block (all three, every time):
+
+  Website: https://theadmitbuddy.com
+  WhatsApp: https://wa.me/919352202643
+  Free call: https://topmate.io/the_admit_buddy
+
+- 4 to 5 hashtags, always including #StudyAbroad plus a country or level tag. Pick from:
+  #StudyAbroad #MastersAbroad #PhDAbroad #FundedPhD #Scholarships #StudyInUSA
+  #StudyInGermany #StudyInEurope #StudyInAustralia #StudyInSingapore #StudyInCanada
+  #IndianStudents #DAAD
 - Length: 1,000 to 2,200 characters.
 
-## Two post types, alternating
+## Three post types, rotating: explainer, resource, meme
 
 Queued posts first: if a folder posts/queued-* exists, take the alphabetically
 first, git mv it to posts/<today>-<slug>, re-check it against the rules
 (re-open every link), and publish it as is.
 
-Otherwise look at the most recent post folder (ignore queued-*). If its image.html linked
-square.css, today is a RESOURCE post (handwritten.css). Otherwise today is an
-EXPLAINER post (square.css). With no previous post, today is an EXPLAINER.
+Otherwise look at the most recent post folder (ignore queued-*) and the stylesheet its
+image.html links:
+- square.css      -> today is a RESOURCE post (handwritten.css, resources.md)
+- handwritten.css -> today is a MEME post (meme.css, memes.md)
+- meme.css        -> today is an EXPLAINER post (square.css, topics.md)
+With no previous post, today is an EXPLAINER.
 
 ### Explainer posts (square infographic, 1080x1080, tools/square.css)
 Topics from topics.md (first unchecked, then tick it).
@@ -72,12 +86,36 @@ and a red hashtag bar ending with "The Admit Buddy".
 
 ### Resource posts (handwritten style, 1080x1080, tools/handwritten.css)
 Topics from resources.md (first unchecked, then tick it).
-6 to 8 items, each free, each with its official link written on the image.
-Red tip box at top, numbered coloured items with an outlined badge on the right
-(deadline, amount or "free"), black "Start here" box at the bottom, sig "The Admit Buddy".
+Match style-references/free-certified-courses-handwritten.png: calm, big text, lots of space.
+Exactly 6 items, each free. Short names only (one line, about 30 characters max).
+NO URLs on the image: full links go in the caption only.
+Layout: underlined title with one blue phrase, a one-line subtitle of sources separated by
+dots, a red tip box (2 to 3 lines that teach something non-obvious), 6 numbered items with
+large square number boxes (58px, number 36px) and item names at about 37px, an uppercase
+outlined badge on the right starting with a check mark ("✓ FREE", "✓ PHD FILTER", or a
+deadline/amount), and a black "Suggested order" box at the bottom, sig "The Admit Buddy".
 Caption: numbered list, each item one line plus its full https link on its own
-line, a "where to start" block, one tip, and "Save this" as the closing line.
+line, a "where to start" block, one tip, the CTA and the links block.
 These posts drive saves and reshares; keep the image useful on its own.
+
+### Meme posts (1080x1080, tools/meme.css)
+Topics from memes.md (first unchecked, then tick it). Look at style-references/meme-ref-*.png
+for the tone and style-references/meme-sample-chat/image.html for the build.
+Formats (pick the one the backlog item names):
+- chat: dark phone chat screenshot (.canvas.chat, .bar, .wall, .msg.in / .msg.out with a
+  .t timestamp, ".msg.out.small" for "..."). 5 to 8 messages, punchline last. Contact
+  names are generic roles only ("Mummy", "Professor", "Friend", "Visa officer"), never a
+  real person.
+- timeline: "Day 1 / Day 10 / Year 4" style (.canvas.timeline, h1, 3 or 4 .row with
+  .when, .face (one emoji), .say). Each row its own colour with style="--c:#hex".
+- listmeme: rows "Label: value" with a flag or emoji (.canvas.listmeme, .top, .r with
+  .flag .k .v) and a dark punchline .panel (.big emoji, .line text).
+Text must be readable on a phone: chat text at least 30px, timeline text at least 32px.
+Caption (shorter, 500 to 1,200 characters): one-line setup that repeats the joke,
+then 3 to 5 short lines of the real, useful lesson behind it (verified if it has facts),
+then the CTA line, the links block and hashtags. Memes must still teach something.
+Humour rules: laugh at the process, never at a person, a university, a country or its
+people. No logos, no real names, no fake figures presented as facts.
 
 ## Brand style (Skill House, matches Instagram)
 
@@ -133,6 +171,9 @@ Same shape as the reference. 7 to 9 scenes:
   image.html. Explainer posts: ".top", ".grid > .card:nth-child(1)" to "(4)",
   ".canvas > .card.light", ".banner". Resource posts: ".tip", ".items > .item:nth-child(N)"
   (group to at most 5 item scenes; pick the strongest items), ".bottom".
+  Meme posts: chat ".wall > .msg:nth-child(N)" (one scene per message or pair), timeline
+  ".row:nth-of-type(N)", listmeme ".top > .r:nth-child(N)" then ".panel". Let the joke
+  land in the voice first, then one scene for the lesson.
 - Last scene "FULL": the CTA ("Save this...", "Book a free call...", or "Follow The Admit Buddy").
 - "kicker": 2 to 4 words, e.g. "PhD in Germany", "Free resources", "Funded Masters".
 
@@ -165,8 +206,9 @@ and open them with Read: the highlighted section must match the caption, nothing
   know #Shorts", "Stop doing <mistake> in your <application> #Shorts". No clickbait that the
   video does not deliver, no all caps, no emojis.
 - description: 2-line hook, "In this Short:" numbered list of the scenes, a line with the
-  source or validity of any figures, the CTA with https://topmate.io/the_admit_buddy, one
-  line about The Admit Buddy, then hashtags. Resource posts: list every resource name with
+  source or validity of any figures, the CTA, the same three-line links block as LinkedIn
+  (Website https://theadmitbuddy.com, WhatsApp https://wa.me/919352202643, Free call
+  https://topmate.io/the_admit_buddy), one line about The Admit Buddy, then hashtags. Resource posts: list every resource name with
   its full https link (links are not clickable in Shorts but are in the description view).
 - hashtags (last line of description): #Shorts plus 5 to 7 from: #PhDinGermany
   #StudyInGermany #PhDAbroad #FundedPhD #StudyAbroad #MastersAbroad #DAAD #PhDinUSA
@@ -188,11 +230,11 @@ and open them with Read: the highlighted section must match the caption, nothing
 ## Files in this repo
 
 - PLAYBOOK.md (this file)
-- topics.md, resources.md: backlogs, first unchecked item goes next
+- topics.md, resources.md, memes.md: backlogs, first unchecked item goes next
 - posts/: one folder per post (post.md, image.html, image.png)
 - posts/queued-*: finished posts to publish next, ahead of the backlog
 - posted.csv: log
 - style-references/: drop the brand's best-performing images here; look at them before designing
-- tools/: render.py, bold.py, square.css, handwritten.css, fonts/
+- tools/: render.py, bold.py, square.css, handwritten.css, meme.css, fonts/
 - tools/short/: make_short.py (image to narrated YouTube Short), requirements.txt
 - posts/<folder>/short.json and video.mp4: the YouTube Short for that post

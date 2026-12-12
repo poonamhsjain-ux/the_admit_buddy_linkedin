@@ -1,0 +1,56 @@
+/* The Admit Buddy: meme posts (1080x1080). Three formats, all built in code:
+   1. .chat     phone chat screenshot (WhatsApp-like, dark)
+   2. .timeline "Day 1 / Day 3 / Year 4" rows: label + emoji face + quote
+   3. .listmeme  "X: ... / Y: ... / Applicant: 🙂" rows with a punchline panel
+   Emojis come from Noto Color Emoji (installed). Brand signature stays small. */
+@font-face { font-family: "Inter"; src: url("fonts/Inter.ttf"); font-weight: 100 900; }
+@font-face { font-family: "Patrick Hand"; src: url("fonts/PatrickHand-Regular.ttf"); }
+@font-face { font-family: "Kalam"; src: url("fonts/Kalam-Bold.ttf"); font-weight: 700; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1080px; }
+body { font-family: "Inter", "Noto Color Emoji", sans-serif; }
+.canvas { width: 1080px; height: 1080px; position: relative; overflow: hidden; display: flex; flex-direction: column; }
+.emo { font-family: "Noto Color Emoji"; }
+.sig { position: absolute; right: 26px; bottom: 14px; font-family: "Kalam", cursive; font-weight: 700; font-size: 20px; color: #C0392B; }
+
+/* ---------- 1. Chat screenshot ---------- */
+.chat { background: #0b141a; color: #e9edef; }
+.chat .bar { display: flex; align-items: center; gap: 18px; padding: 26px 34px; background: #1f2c34; }
+.chat .back { font-size: 40px; color: #e9edef; line-height: 1; }
+.chat .av { width: 74px; height: 74px; border-radius: 50%; background: var(--av, #6b4fbb); color: #fff; font-weight: 700; font-size: 30px; display: flex; align-items: center; justify-content: center; }
+.chat .who { flex: 1; }
+.chat .who .n { font-size: 36px; font-weight: 600; }
+.chat .who .s { font-size: 22px; color: #8696a0; margin-top: 2px; }
+.chat .icons { display: flex; gap: 34px; font-size: 34px; color: #e9edef; }
+.chat .wall { flex: 1; padding: 22px 34px 60px; display: flex; flex-direction: column; gap: 16px;
+  background-image: radial-gradient(rgba(255,255,255,0.035) 2px, transparent 2px); background-size: 34px 34px; }
+.chat .day { align-self: center; background: #1f2c34; color: #8696a0; font-size: 22px; padding: 8px 18px; border-radius: 10px; margin-bottom: 4px; }
+.chat .msg { max-width: 76%; padding: 14px 20px 30px; border-radius: 16px; font-size: 33px; line-height: 1.32; position: relative; }
+.chat .msg .t { position: absolute; right: 16px; bottom: 8px; font-size: 18px; color: #8696a0; white-space: nowrap; }
+.chat .msg .t .ticks { color: #53bdeb; margin-left: 6px; }
+.chat .in { align-self: flex-start; background: #202c33; border-top-left-radius: 4px; }
+.chat .out { align-self: flex-end; background: #005c4b; border-top-right-radius: 4px; }
+.chat .msg.small { padding: 12px 20px 30px; min-width: 150px; }
+.chat .typing { align-self: flex-start; color: #8696a0; font-size: 22px; font-style: italic; }
+
+/* ---------- 2. Timeline ---------- */
+.timeline { background: #faf8f4; color: #1a1a1a; padding: 34px 50px 50px; gap: 10px; font-family: "Patrick Hand", "Noto Color Emoji", cursive; }
+.timeline h1 { font-family: "Kalam", cursive; font-weight: 700; font-size: 52px; text-align: center; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 10px; margin-bottom: 14px; }
+.timeline .row { display: grid; grid-template-columns: 190px 130px 1fr; align-items: center; gap: 18px; flex: 1; border-top: 2px dashed #d8d0c4; padding: 10px 0; }
+.timeline .row:first-of-type { border-top: none; }
+.timeline .when { font-family: "Kalam", cursive; font-weight: 700; font-size: 32px; line-height: 1.1; color: var(--c, #1a1a1a); text-align: center; }
+.timeline .face { width: 118px; height: 118px; border-radius: 50%; border: 3px solid var(--c, #1a1a1a); display: flex; align-items: center; justify-content: center; font-size: 66px; font-family: "Noto Color Emoji"; background: #fff; }
+.timeline .say { font-size: 36px; line-height: 1.22; }
+.timeline .say .hl { color: var(--c); }
+
+/* ---------- 3. List meme with punchline panel ---------- */
+.listmeme { background: #faf8f4; color: #111; }
+.listmeme .top { padding: 46px 56px 34px; display: flex; flex-direction: column; gap: 26px; border-bottom: 4px solid #111; }
+.listmeme .r { display: grid; grid-template-columns: 64px auto 1fr; align-items: center; gap: 20px; }
+.listmeme .r .flag { font-family: "Noto Color Emoji"; font-size: 52px; }
+.listmeme .r .k { font-weight: 800; font-size: 38px; white-space: nowrap; }
+.listmeme .r .v { font-family: "Patrick Hand", "Noto Color Emoji", cursive; font-size: 40px; text-align: right; }
+.listmeme .panel { flex: 1; background: #2c2f36; color: #fff; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 18px; padding: 30px; text-align: center; }
+.listmeme .panel .big { font-family: "Noto Color Emoji"; font-size: 150px; line-height: 1; }
+.listmeme .panel .line { font-family: "Patrick Hand", cursive; font-size: 44px; max-width: 820px; line-height: 1.2; }
+.listmeme .sig { color: #f2b8ae; }
