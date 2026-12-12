@@ -30,8 +30,6 @@ Dates worth knowing:
 SINGA applications for the January intake are open from 2 December to 1 June.
 Most Erasmus Mundus programmes close between October and January, so check each programme's own site now.
 
-One tip: a portal shows the big government awards. Most PhD funding still sits on each university's own page. Shortlist on the portal, then go to the department.
-
 Book a free call with us.
 
 Website: https://theadmitbuddy.com
