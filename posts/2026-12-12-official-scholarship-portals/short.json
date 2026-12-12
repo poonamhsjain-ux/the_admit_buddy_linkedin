@@ -1,0 +1,49 @@
+{
+ "kicker": "Free resources",
+ "scenes": [
+  {
+   "selector": "FULL",
+   "caption": "Still finding scholarships on random blogs?",
+   "voice": "Okay. So you're still finding scholarships on random blogs?"
+  },
+  {
+   "selector": ".tip",
+   "caption": "Shortlist on the official portal, then go to the department.",
+   "voice": "Here's the thing. Every country has an official page. Shortlist there... then go to the department."
+  },
+  {
+   "selector": ".items > .item:nth-child(1)",
+   "caption": "1. Study Australia: Scholarships",
+   "voice": "Australia? Study Australia lists the government awards, including the Research Training Program."
+  },
+  {
+   "selector": ".items > .item:nth-child(2)",
+   "caption": "2. A*STAR SINGA: S$2,700 a month",
+   "voice": "Singapore has SINGA. A PhD award with full tuition and two thousand seven hundred Singapore dollars a month."
+  },
+  {
+   "selector": ".items > .item:nth-child(3)",
+   "caption": "3. NL Scholarship: 5,000 euros in year 1",
+   "voice": "The Netherlands gives the NL Scholarship. Five thousand euros in your first year."
+  },
+  {
+   "selector": ".items > .item:nth-child(5)",
+   "caption": "5. Erasmus Mundus: open to students worldwide",
+   "voice": "And Erasmus Mundus. EU joint master's programmes, open to students from all over the world."
+  },
+  {
+   "selector": ".bottom",
+   "caption": "PhD: SINGA first. Masters: Erasmus Mundus first.",
+   "voice": "So, where to start? For a PhD, SINGA. For a master's... Erasmus Mundus. Links are in the description."
+  },
+  {
+   "selector": "FULL",
+   "caption": "Book a free call with us.",
+   "voice": "Book a free call with us. And follow The Admit Buddy."
+  }
+ ],
+ "youtube": {
+  "title": "Scholarships to study abroad: 6 official portals to bookmark #Shorts",
+  "description": "Stop searching for scholarships on random blogs.\nEvery major study destination has an official page that lists its own scholarships.\n\nIn this Short:\n1. Why the official portal comes first, and the department page next\n2. Study Australia: Scholarships\n3. A*STAR SINGA, Singapore (full tuition, S$2,700 a month)\n4. Study in NL: NL Scholarship (5,000 euros in year 1)\n5. Erasmus Mundus catalogue\n6. Where to start for a PhD and for a Masters\n\nAll six resources:\n1. Study Australia: Scholarships\nhttps://www.studyaustralia.gov.au/en/plan-your-studies/scholarships\n2. A*STAR SINGA, Singapore\nhttps://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa\n3. Study in NL: NL Scholarship\nhttps://www.studyinnl.org/nl-scholarship\n4. Campus France: Campus Bourses\nhttps://www.campusfrance.org/en/bursaries-foreign-students\n5. Erasmus Mundus catalogue\nhttps://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en\n6. Fulbright-Nehru Master's Fellowships (USIEF)\nhttps://www.usief.org.in/?p=176\n\nFigures from the official A*STAR and Study in NL pages, checked 12 December 2026. SINGA stipend rises to S$3,200 a month after the qualifying exam.\n\nBook a free call with us.\n\nWebsite: https://theadmitbuddy.com\nWhatsApp: https://wa.me/919352202643\nFree call: https://topmate.io/the_admit_buddy\n\nThe Admit Buddy helps students get funded PhD and Masters admits in the US, Europe, Australia, Singapore and beyond.\n\n#Shorts #StudyAbroad #MastersAbroad #PhDAbroad #FundedPhD #IndianStudents #ScholarshipsForIndianStudents #StudyInSingapore"
+ }
+}
