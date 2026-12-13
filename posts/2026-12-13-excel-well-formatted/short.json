@@ -1,0 +1,36 @@
+{
+  "kicker": "Application season",
+  "scenes": [
+    {"selector": "FULL",
+     "caption": "Every applicant in December.",
+     "voice": "Okay. Be honest. Is this you right now?"},
+    {"selector": ".wall > .msg:nth-child(2)",
+     "caption": "beta, did you apply to universities?",
+     "voice": "Mummy asks. Beta, did you apply to universities?"},
+    {"selector": ".wall > .msg:nth-child(3)",
+     "caption": "I'm still shortlisting",
+     "voice": "And you say... I'm still shortlisting."},
+    {"selector": ".wall > .msg:nth-child(4)",
+     "caption": "you said that in August",
+     "voice": "You said that in August."},
+    {"selector": ".wall > .msg:nth-child(5)",
+     "caption": "63 universities in 7 countries",
+     "voice": "But my Excel has sixty three universities in seven countries!"},
+    {"selector": ".wall > .msg:nth-child(6)",
+     "caption": "and how many applications sent?",
+     "voice": "And how many applications sent?"},
+    {"selector": ".wall > .msg:nth-child(8)",
+     "caption": "the Excel is very well formatted",
+     "voice": "Umm... the Excel is very well formatted."},
+    {"selector": "FULL",
+     "caption": "Sort by deadline. Start the slow parts. Submit one this week.",
+     "voice": "Here's the thing. Sort your list by deadline, not ranking. Ask recommenders now. And submit one application this week."},
+    {"selector": "FULL",
+     "caption": "Text us on WhatsApp with your profile.",
+     "voice": "Stuck on your shortlist? Text us on WhatsApp. The link is in the description."}
+  ],
+  "youtube": {
+    "title": "Study abroad applications: when your shortlist has 63 universities and 0 sent #Shorts",
+    "description": "Shortlisting feels like progress, so it quietly becomes the whole project. Mummy has questions.\n\nIn this Short:\n1. Mummy asks if you applied\n2. \"I'm still shortlisting\"\n3. The Excel with 63 universities\n4. How many applications sent?\n5. What to do instead: sort by deadline, start the slow parts, submit one this week\n\nThe numbers in the chat are part of the joke. Always check each program's own page for its deadline and requirements.\n\nText us on WhatsApp with your profile and target country.\n\nWebsite: https://theadmitbuddy.com\nWhatsApp: https://wa.me/919352202643\nFree call: https://topmate.io/the_admit_buddy\n\nThe Admit Buddy helps students get funded PhD and Masters admits in Europe, the US, Australia, Singapore and beyond.\n\n#Shorts #StudyAbroad #MastersAbroad #PhDAbroad #IndianStudents #ScholarshipsForIndianStudents #ApplicationSeason"
+  }
+}
