@@ -2,7 +2,7 @@
 
 Many applicants read "fully funded" and stop reading. Two fully funded offers can still differ by thousands of dollars a year.
 
-In a US PhD, "funded" usually means two things: your tuition is waived, and you get a stipend to live on. Most packages also pay your health insurance. Fees are where offers differ, so get them in writing.
+In a US PhD, "funded" usually means two things: your tuition is waived, and you get a stipend to live on. Many packages also pay your health insurance. Fees are where offers differ, so get them in writing.
 
 How the stipend is paid:
 TA: you teach, grade or run lab sections.
