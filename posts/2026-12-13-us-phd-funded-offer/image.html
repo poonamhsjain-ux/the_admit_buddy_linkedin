@@ -1,0 +1,82 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../tools/square.css">
+<style>
+.note { font-size:13.5px; color:var(--muted); margin-top:7px; }
+.money { display:flex; align-items:baseline; gap:8px; margin-bottom:8px; }
+.money .big { font-size:38px; }
+.money span.u { font-size:15px; font-weight:600; color:var(--muted); }
+.steps { display:grid; grid-template-columns: repeat(4, 1fr); gap:12px; }
+.step { display:flex; gap:9px; align-items:flex-start; font-size:15.5px; line-height:1.35; }
+.step .ico { --c: var(--mustard); }
+.ilist li{font-size:18px !important;} table{font-size:17px;} .step{font-size:17px;} .card h2{font-size:27px;}</style></head>
+<body><div class="canvas">
+
+<div class="top">
+  <div class="titles">
+    <div class="kicker">PhD in the USA</div>
+    <div class="title">What <span class="hl">"funded"</span> means<br>in a US PhD offer</div>
+    <div class="sub">Usually a <b>tuition waiver plus a stipend</b>, paid through a TA, an RA or a fellowship. The details decide <b>what you actually live on</b>.</div>
+  </div>
+  <svg class="starburst" viewBox="0 0 120 120">
+    <g transform="translate(60 60)">
+      <polygon fill="#C0392B" points="0.0,-56.0 8.0,-40.2 21.4,-51.7 22.8,-34.1 39.6,-39.6 34.1,-22.8 51.7,-21.4 40.2,-8.0 56.0,0.0 40.2,8.0 51.7,21.4 34.1,22.8 39.6,39.6 22.8,34.1 21.4,51.7 8.0,40.2 0.0,56.0 -8.0,40.2 -21.4,51.7 -22.8,34.1 -39.6,39.6 -34.1,22.8 -51.7,21.4 -40.2,8.0 -56.0,0.0 -40.2,-8.0 -51.7,-21.4 -34.1,-22.8 -39.6,-39.6 -22.8,-34.1 -21.4,-51.7 -8.0,-40.2"/>
+      <circle r="34" fill="#faf8f4"/>
+      <text y="3" text-anchor="middle" font-family="Playfair Display" font-style="italic" font-weight="800" font-size="17" fill="#1f1a17">US PhD</text>
+      <text y="19" text-anchor="middle" font-family="Inter" font-weight="700" font-size="10" fill="#C0392B">EXPLAINED</text>
+    </g>
+  </svg>
+</div>
+
+<div class="grid">
+  <div class="card c-red"><h2>What a package usually covers</h2><div class="body">
+    <ul class="ilist">
+      <li><span class="ico ok">✓</span><span><b>Tuition</b> waived (tuition remission)</span></li>
+      <li><span class="ico ok">✓</span><span>A <b>stipend</b> for living costs</span></li>
+      <li><span class="ico ok">✓</span><span><b>Health insurance</b>, often paid in full</span></li>
+      <li><span class="ico no">✕</span><span><b>Fees</b> are not always covered: get it in writing</span></li>
+    </ul>
+  </div></div>
+
+  <div class="card c-navy"><h2>TA, RA or fellowship</h2><div class="body">
+    <ul class="ilist">
+      <li><span class="ico info">i</span><span><b>TA:</b> you teach, grade or run lab sections</span></li>
+      <li><span class="ico info">i</span><span><b>RA:</b> paid research, often on your advisor's grant</span></li>
+      <li><span class="ico info">i</span><span><b>Fellowship:</b> funding with no TA or RA duties</span></li>
+      <li><span class="ico ok">✓</span><span>Cornell: TA or RA averages <b>15 hours a week</b></span></li>
+    </ul>
+  </div></div>
+
+  <div class="card c-ink"><h2>Different money, 2026-27</h2><div class="body">
+    <table>
+      <tr><th>University</th><th>Academic year</th><th>12 months</th></tr>
+      <tr><td>Cornell (TA or RA, min.)</td><td><b>$36,684</b></td><td><b>$48,912</b></td></tr>
+      <tr><td>UW-Madison (RA, min.)</td><td><b>$30,614</b></td><td><b>$37,417</b></td></tr>
+      <tr><td>Princeton (PhD)</td><td>TA: <b>$48,510</b></td><td><b>$52,680+</b></td></tr>
+    </table>
+    <div class="note">Gross, before tax. Princeton TA rate is for 10 months; its 12-month rate is $52,680 to $55,440.</div>
+  </div></div>
+
+  <div class="card c-green"><h2>On an F-1 visa</h2><div class="body">
+    <ul class="ilist">
+      <li><span class="ico info">i</span><span>On-campus work: max <b>20 hours a week</b> while school is in session</span></li>
+      <li><span class="ico no">✕</span><span>Off-campus work only after <b>one full academic year</b>, and only for qualifying hardship</span></li>
+      <li><span class="ico ok">✓</span><span>So the stipend is, in practice, <b>your income</b></span></li>
+    </ul>
+  </div></div>
+</div>
+
+<div class="card c-mustard light"><h2>Before you accept, check 4 things</h2><div class="body">
+  <div class="steps">
+    <div class="step"><span class="ico num">1</span><span>Is the stipend for <b>9, 10 or 12 months</b>?</span></div>
+    <div class="step"><span class="ico num">2</span><span>How many <b>years are guaranteed</b>?</span></div>
+    <div class="step"><span class="ico num">3</span><span>Are <b>fees and insurance</b> covered?</span></div>
+    <div class="step"><span class="ico num">4</span><span><b>TA or RA</b> each term, and who pays <b>summer</b>?</span></div>
+  </div>
+</div></div>
+
+<div class="spacer"></div>
+<div class="banner">
+  <svg width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="none" stroke="#f2b8ae" stroke-width="2.5"/><text x="22" y="30" text-anchor="middle" font-family="Playfair Display" font-style="italic" font-weight="800" font-size="24" fill="#f2b8ae">$</text></svg>
+  <div><div class="t1">Two "fully funded" offers can differ by thousands.</div><div class="t2">Compare the 12-month total, the guaranteed years and the fees.</div></div>
+</div>
+<div class="tags"><span>#PhDAbroad</span><span>#StudyInUSA</span><span>#FundedPhD</span><span>#IndianStudents</span><span class="brand">The Admit Buddy</span></div>
+</div></body></html>
