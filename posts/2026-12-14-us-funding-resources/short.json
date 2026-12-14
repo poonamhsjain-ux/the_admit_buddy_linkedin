@@ -1,0 +1,49 @@
+{
+ "kicker": "Funded US degree",
+ "scenes": [
+  {
+   "selector": "FULL",
+   "caption": "Planning your US PhD around the NSF fellowship?",
+   "voice": "Okay. So you're planning your US PhD around the N S F fellowship?"
+  },
+  {
+   "selector": ".tip",
+   "caption": "NSF GRFP: US citizens and green card holders only.",
+   "voice": "Here's the thing. It's only for US citizens and green card holders. Your PhD money comes from the department."
+  },
+  {
+   "selector": ".items > .item:nth-child(1)",
+   "caption": "1. EducationUSA India (USIEF): free advising",
+   "voice": "Start with EducationUSA at U S I E F. Free advising."
+  },
+  {
+   "selector": ".items > .item:nth-child(3)",
+   "caption": "3. CGS April 15 Resolution",
+   "voice": "Got a funding offer early? You don't have to accept or decline it before April fifteenth."
+  },
+  {
+   "selector": ".items > .item:nth-child(4)",
+   "caption": "4. AAUW: $20,000 master's, $25,000 doctorate",
+   "voice": "Women in STEM? AAUW International Fellowships. Twenty thousand dollars for a master's... twenty five thousand for a doctorate."
+  },
+  {
+   "selector": ".items > .item:nth-child(5)",
+   "caption": "5. Inlaks: up to $120,000",
+   "voice": "And Inlaks, for Indian students. Up to one hundred and twenty thousand dollars. But you need the admit first."
+  },
+  {
+   "selector": ".bottom",
+   "caption": "EducationUSA first. Read April 15 before offers arrive.",
+   "voice": "So, where to start? EducationUSA first. Links are in the description."
+  },
+  {
+   "selector": "FULL",
+   "caption": "Book a free call with us.",
+   "voice": "Book a free call with us. And follow The Admit Buddy."
+  }
+ ],
+ "youtube": {
+  "title": "Funded PhD in the USA: 6 free resources for international students #Shorts",
+  "description": "The NSF fellowship is not for international students.\nHere is where your US PhD and Masters funding actually comes from.\n\nIn this Short:\n1. Why NSF GRFP is for US citizens and green card holders only\n2. EducationUSA India at USIEF (free advising)\n3. CGS April 15 Resolution (no need to accept a funding offer before April 15)\n4. AAUW International Fellowships ($20,000 master's, $25,000 doctorate)\n5. Inlaks Scholarships (up to USD 120,000)\n6. Where to start\n\nAll six resources:\n1. EducationUSA India at USIEF\nhttps://usief.org.in/Free-Services.aspx\n2. Study in the States School Search (DHS)\nhttps://studyinthestates.dhs.gov/school-search\n3. Council of Graduate Schools April 15 Resolution\nhttps://cgsnet.org/resources/for-current-prospective-graduate-students/april-15-resolution/\n4. AAUW International Fellowships\nhttps://www.aauw.org/resources/programs/international-fellowships/\n5. Inlaks Scholarships\nhttps://inlaksfoundation.org/scholarships\n6. Fulbright-Nehru Doctoral Research Fellowships (USIEF)\nhttps://www.usief.org.in/fulbright-fellowships/fellowships-for-indian-citizen/fulbright-nehru-doctoral-research-fellowships\n\nFigures from the official NSF, AAUW and Inlaks pages, checked 14 December 2026. AAUW is for women who are not US citizens or permanent residents, in STEM degree programs. Inlaks requires an admit first and excludes some fields.\n\nBook a free call with us.\n\nWebsite: https://theadmitbuddy.com\nWhatsApp: https://wa.me/919352202643\nFree call: https://topmate.io/the_admit_buddy\n\nThe Admit Buddy helps students get funded PhD and Masters admits in the US, Europe, Australia, Singapore and beyond.\n\n#Shorts #PhDinUSA #StudyAbroad #FundedPhD #MastersAbroad #IndianStudents #ScholarshipsForIndianStudents #StudyInUSA"
+ }
+}
