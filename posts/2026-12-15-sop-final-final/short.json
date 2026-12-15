@@ -1,0 +1,33 @@
+{
+  "kicker": "Writing your SOP",
+  "scenes": [
+    {"selector": "FULL",
+     "caption": "Every SOP, every application season.",
+     "voice": "Okay. Be honest. How many drafts is your S O P on right now?"},
+    {"selector": ".row:nth-of-type(1)",
+     "caption": "Draft 1: the committee will cry.",
+     "voice": "Draft one. This is my best work. Honest, powerful... the committee will cry."},
+    {"selector": ".row:nth-of-type(2)",
+     "caption": "Draft 7: added a quote.",
+     "voice": "Draft seven. A friend said start with a quote. So... you added a quote."},
+    {"selector": ".row:nth-of-type(3)",
+     "caption": "Draft 23: Draft 1 again. But worse.",
+     "voice": "Draft twenty three. Removed the quote. It's basically draft one again. But worse."},
+    {"selector": ".row:nth-of-type(4)",
+     "caption": "final_FINAL_v3_reallyfinal.pdf",
+     "voice": "And what finally gets uploaded? Final, final, v three, really final dot P D F."},
+    {"selector": "FULL",
+     "caption": "Read the prompt. One core draft. One or two readers.",
+     "voice": "Here's the thing. Read each program's own prompt and length limit first. Keep one core draft and tailor it. And pick one or two readers from your field."},
+    {"selector": "FULL",
+     "caption": "Decide what done means. Then submit.",
+     "voice": "Oh, and decide what done means before you start. Rewriting feels like progress. Submitting is progress."},
+    {"selector": "FULL",
+     "caption": "Text us on WhatsApp with your profile.",
+     "voice": "Stuck on draft twenty three? Text us on WhatsApp. The link is in the description."}
+  ],
+  "youtube": {
+    "title": "SOP writing: Draft 1 vs Draft 23 vs final_FINAL_v3_reallyfinal.pdf #Shorts",
+    "description": "Draft 1 was your best work. Draft 23 is Draft 1 again, but worse.\nIf your SOP has been rewritten so many times you forgot what it is for, this one is for you.\n\nIn this Short:\n1. Draft 1: the committee will cry\n2. Draft 7: added a quote\n3. Draft 23: removed the quote\n4. Submitted: final_FINAL_v3_reallyfinal.pdf\n5. What helps: read each program's own prompt and length limit, keep one core draft and tailor it, pick one or two readers from your field, decide what done means\n\nThe draft numbers are part of the joke. Always check each program's own page for its SOP prompt and length limit.\n\nText us on WhatsApp with your profile and target country.\n\nWebsite: https://theadmitbuddy.com\nWhatsApp: https://wa.me/919352202643\nFree call: https://topmate.io/the_admit_buddy\n\nThe Admit Buddy helps students get funded PhD and Masters admits in Europe, the US, Australia, Singapore and beyond.\n\n#Shorts #StudyAbroad #MastersAbroad #PhDAbroad #IndianStudents #ScholarshipsForIndianStudents #SOPWriting"
+  }
+}
