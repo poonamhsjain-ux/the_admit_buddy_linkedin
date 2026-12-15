@@ -8,7 +8,7 @@ No numbers presented as facts: any figure in a meme must be obviously part of th
 (like "63 universities in my Excel") or verified on an official page.
 
 - [x] chat: Mom asks how many applications are sent; "the Excel is very well formatted" (sample in style-references/meme-sample-chat)
-- [ ] timeline: An applicant's SOP. Draft 1 "this is my best work" / Draft 7 / Draft 23 / Submitted: "final_FINAL_v3_reallyfinal.pdf"
+- [x] timeline: An applicant's SOP. Draft 1 "this is my best work" / Draft 7 / Draft 23 / Submitted: "final_FINAL_v3_reallyfinal.pdf"
 - [ ] chat: Applicant emails a professor; seen 3 weeks later; reply: "Please apply through the official portal"
 - [ ] listmeme: US: GRE optional / Germany: APS required / Australia: Genuine Student statement / Applicant: 🙂
 - [ ] timeline: Waiting for results. Day 1 refreshing the portal / Week 3 refreshing the portal / Week 8 the portal is down
