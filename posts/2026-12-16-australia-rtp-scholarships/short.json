@@ -1,0 +1,54 @@
+{
+  "kicker": "PhD in Australia",
+  "scenes": [
+    {
+      "selector": "FULL",
+      "caption": "There is no single national RTP application.",
+      "voice": "Okay. Looking for the one form for an Australian R T P scholarship? There isn't one."
+    },
+    {
+      "selector": ".top",
+      "caption": "Government money. Each university decides who gets it.",
+      "voice": "It's government money. But each university decides who gets it."
+    },
+    {
+      "selector": ".grid > .card:nth-child(1)",
+      "caption": "Tuition fees, a stipend, and allowances.",
+      "voice": "It can pay tuition, a stipend, and allowances. Not always all three."
+    },
+    {
+      "selector": ".grid > .card:nth-child(2)",
+      "caption": "Open to domestic and international students.",
+      "voice": "International students can get it too. And you can apply to several universities."
+    },
+    {
+      "selector": ".grid > .card:nth-child(3)",
+      "caption": "2027: $44,293 at Sydney, $41,100 at Monash.",
+      "voice": "In twenty twenty seven, Sydney pays forty four thousand two hundred and ninety three dollars. Monash? Forty one thousand one hundred."
+    },
+    {
+      "selector": ".grid > .card:nth-child(4)",
+      "caption": "PhD: 3 to 4 years maximum. ANU pays 3.5 years.",
+      "voice": "A P h D gets three to four years at most. A N U pays three and a half."
+    },
+    {
+      "selector": ".canvas > .card.light",
+      "caption": "Check: cover, form, deadline, years.",
+      "voice": "So check what it covers, the form, the deadline, and the years."
+    },
+    {
+      "selector": ".banner",
+      "caption": "Decided university by university.",
+      "voice": "R T P is decided university by university."
+    },
+    {
+      "selector": "FULL",
+      "caption": "Save this for your application season.",
+      "voice": "Save this for your application season."
+    }
+  ],
+  "youtube": {
+    "title": "RTP scholarship Australia: what it covers and what it pays in 2027 #Shorts",
+    "description": "There is no single national application for an Australian RTP scholarship. The money is from the Australian Government, but each university decides who gets it and how much it pays.\n\nIn this Short:\n1. What RTP can pay for: tuition fees, a stipend, allowances\n2. Who can get it (domestic and international, research degrees)\n3. 2027 stipends: Sydney $44,293, Monash $41,100, ANU $40,475 (government base rate $35,550)\n4. How long it runs (PhD 3 to 4 years maximum, research Masters up to 2 years)\n5. Four things to check before you apply\n\nFigures: full-time stipend per year in AUD, 2027 rates, from the Australian Government Department of Education and the University of Sydney, Monash and ANU scholarship pages, checked 16 December 2026.\n\nSave this for your application season.\n\nWebsite: https://theadmitbuddy.com\nWhatsApp: https://wa.me/919352202643\nFree call: https://topmate.io/the_admit_buddy\n\nThe Admit Buddy helps students get funded PhD and Masters admits in Europe, the US, Australia and beyond.\n\n#Shorts #StudyInAustralia #PhDAbroad #FundedPhD #StudyAbroad #IndianStudents #ScholarshipsForIndianStudents #RTPScholarship"
+  }
+}
