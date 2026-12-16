@@ -1,8 +1,17 @@
 # Daily LinkedIn playbook: The Admit Buddy company page
 
-Each day a scheduled Claude run follows this file to write one post, build its image,
-store the image in this repo, and schedule it on Buffer for 6:00 PM IST on the
-LinkedIn company page "The Admit Buddy".
+Two scheduled Claude runs a day follow this file. Each writes one post, builds its image,
+stores the image in this repo, schedules it on Buffer on the LinkedIn company page
+"The Admit Buddy", and makes the matching YouTube Short at the same time.
+
+| Slot | Post time (IST) | Run starts (IST) | What |
+|---|---|---|---|
+| MORNING | 07:00 | about 05:45 | Admissions information: the explainer / resource / meme rotation below |
+| EVENING | 21:00 | about 18:40 | New openings: funded Masters, PhD positions and scholarships with deadlines and requirements (see "Evening openings posts") |
+
+The run's prompt says which slot it is. "<slot time>" below means 07:00 for MORNING and
+21:00 for EVENING. Folder names: MORNING posts/<YYYY-MM-DD>-<slug>, EVENING
+posts/<YYYY-MM-DD>-open-<slug> (always with "-open-").
 
 ## Fixed IDs
 
@@ -20,9 +29,11 @@ Never post to channel 6b18c63b5ead0a865d65d0c7 (Puja's personal profile) from th
 1. Never use an em dash anywhere: post text, image text, commit messages, messages to Puja.
    Check post.md and image.html before posting; the count must be 0.
 2. Never publish text without its image. Never publish a half-checked image.
-3. One post per day. If posted.csv already has a LinkedIn row for today's IST date with
-   status scheduled or posted, skip to the YouTube Short section: do it only if there is
-   no "YT:" row for today yet, otherwise stop.
+3. One post per slot per day. MORNING: if posted.csv already has a non-"YT:" row for
+   today's IST date whose folder does NOT contain "-open-" and whose status is scheduled or
+   posted, skip to the YouTube Short section and do it only if that folder has no "YT:" row
+   yet, otherwise stop. EVENING: the same check, using rows whose folder contains "-open-".
+   (Rows before 2026-12-17 were a single 18:00 slot and count as MORNING.)
 4. Every number, deadline, stipend, fee and requirement must be verified the same day
    on the OFFICIAL source (university, funding body, embassy or government page). If not
    confirmed, leave it out. A wrong deadline costs a student an application.
@@ -47,7 +58,7 @@ Never post to channel 6b18c63b5ead0a865d65d0c7 (Puja's personal profile) from th
   founder story.
 - Open with a specific misconception or a concrete mistake applicants make.
 - Short paragraphs, single-line statements, numbered lists as plain lines.
-- End with one CTA line, rotating (check the last post.md and use the next):
+- End with one CTA line, rotating (check the last post.md of the SAME slot and use the next):
   1. "Book a free call with us."
   2. "Text us on WhatsApp with your profile and target country."
   3. "Save this for your application season."
@@ -70,8 +81,10 @@ Queued posts first: if a folder posts/queued-* exists, take the alphabetically
 first, git mv it to posts/<today>-<slug>, re-check it against the rules
 (re-open every link), and publish it as is.
 
-Otherwise look at the most recent post folder (ignore queued-*) and the stylesheet its
-image.html links:
+Queued posts are MORNING posts unless the folder name is queued-open-*, which are EVENING.
+
+Otherwise (MORNING slot) look at the most recent MORNING post folder (ignore queued-* and
+every folder containing "-open-") and the stylesheet its image.html links:
 - square.css      -> today is a RESOURCE post (handwritten.css, resources.md)
 - handwritten.css -> today is a MEME post (meme.css, memes.md)
 - meme.css        -> today is an EXPLAINER post (square.css, topics.md)
@@ -97,6 +110,34 @@ deadline/amount), and a black "Suggested order" box at the bottom, sig "The Admi
 Caption: numbered list, each item one line plus its full https link on its own
 line, a "where to start" block, one tip, the CTA and the links block.
 These posts drive saves and reshares; keep the image useful on its own.
+
+### Evening openings posts (handwritten style, 1080x1080, tools/handwritten.css)
+EVENING slot only. Subject of the day and sources are in openings.md (by IST weekday).
+- Exactly 6 openings when 6 can be verified, otherwise 5. Fewer than 5 verified: do not post,
+  log "failed: fewer than 5 verified openings" and tell Puja.
+- Each opening must be open today on its OFFICIAL page (the university job or admissions page,
+  or the funder's own page). Aggregators (EURAXESS, DAAD database, FindAPhD, jobs.ac.uk,
+  academics.de, Nature Careers, university portals) are only for finding; the link in the
+  caption is the official ad. The deadline must be at least 7 days after today and stated on
+  that page. Requirements are taken from that page, never guessed. No deadline stated or
+  "until filled": leave it out.
+- Mix: at least 3 countries, at most 2 openings from one country, Masters and PhD where the
+  subject allows. Do not repeat an opening that appears in any earlier -open- post.md.
+- Image: same layout as a resource post. Title like "6 funded PhD openings in <subject>" with
+  the subject in blue, byline = countries separated by dots, red tip box = one non-obvious
+  thing about applying to these (2 to 3 lines), each item a short name ("PhD, battery
+  materials, KTH", about 30 characters) with a badge showing the deadline ("CLOSES 15 JAN").
+  Black bottom box: "Apply first:" the two closest deadlines. No URLs on the image.
+- Caption: one-line hook, then per opening: a numbered line (position, institution, country),
+  a line "Funding:" (only what the ad states), a line "Needs:" (2 to 3 key requirements from
+  the ad), a line "Deadline: <date>" and the official https link on its own line. Then
+  "Deadlines are as listed on the official pages on <today's date>. Always check the ad
+  before applying.", the CTA line, the links block and hashtags. Can run to 2,800 characters.
+- Short: hook (how many openings, the subject), then the tip, then up to 5 item scenes with
+  the deadline spoken ("closes on the fifteenth of January"), then ".bottom", then the CTA.
+  YouTube title pattern: "Funded PhD openings in <subject>: <n> positions, deadlines in
+  <month> #Shorts". Description lists every opening with its deadline and official link.
+- After posting, add each opening to openings-log.csv (date,title,institution,country,deadline,url).
 
 ### Meme posts (1080x1080, tools/meme.css)
 Topics from memes.md (first unchecked, then tick it). Look at style-references/meme-ref-*.png
@@ -145,8 +186,8 @@ renders the same.
    poll list_assets until ready.
 5. Buffer create_post: channel above, schedulingType automatic, text = post.md,
    assets [{image: {id, metadata: {altText}}}] with a one-sentence alt text.
-   Before 18:00 IST: mode customScheduled, dueAt <today>T18:00:00+05:30.
-   At or after 18:00 IST: mode shareNow.
+   Before the slot time: mode customScheduled, dueAt <today>T<slot time>:00+05:30
+   (07:00 MORNING, 21:00 EVENING). At or after the slot time: mode shareNow.
 6. Append to posted.csv: date,folder,title,buffer_post_id,status. Commit and push.
 7. Do the YouTube Short (next section).
 8. Message Puja one line: title, scheduled time, and whether the YouTube Short is scheduled.
@@ -222,15 +263,15 @@ and open them with Read: the highlighted section must match the caption, nothing
    text = youtube.description, assets [{video: {id}}],
    metadata.youtube = {type: "short", title: youtube.title, categoryId: "27",
    privacy: "public", madeForKids: false, notifySubscribers: true, embeddable: true},
-   same mode and dueAt as the LinkedIn post (customScheduled <today>T18:00:00+05:30,
-   or shareNow at or after 18:00 IST).
+   same mode and dueAt as the LinkedIn post of the same slot.
 4. Append a row to posted.csv: date,folder,"YT: <title>",buffer_post_id,status
-   (status "youtube scheduled 18:00 IST" or "youtube failed: <reason>"). Commit and push.
+   (status "youtube scheduled <slot time> IST" or "youtube failed: <reason>"). Commit and push.
 
 ## Files in this repo
 
 - PLAYBOOK.md (this file)
-- topics.md, resources.md, memes.md: backlogs, first unchecked item goes next
+- topics.md, resources.md, memes.md: MORNING backlogs, first unchecked item goes next
+- openings.md: EVENING subject rotation and sources; openings-log.csv: every opening posted
 - posts/: one folder per post (post.md, image.html, image.png)
 - posts/queued-*: finished posts to publish next, ahead of the backlog
 - posted.csv: log
