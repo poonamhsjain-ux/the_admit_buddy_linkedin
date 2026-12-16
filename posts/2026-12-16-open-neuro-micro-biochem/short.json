@@ -1,0 +1,54 @@
+{
+ "kicker": "Funded PhD openings",
+ "scenes": [
+  {
+   "selector": "FULL",
+   "caption": "5 funded PhDs in neuroscience, microbiology, biochemistry",
+   "voice": "Five funded PhD openings in neuroscience, microbiology and biochemistry. All closing in January."
+  },
+  {
+   "selector": ".tip",
+   "caption": "ISTA and Marburg: apply once, choose your lab later.",
+   "voice": "Here's the thing. ISTA and Marburg are programmes. Apply once... pick your lab later."
+  },
+  {
+   "selector": ".items > .item:nth-child(1)",
+   "caption": "1. PhD in neuroscience, ISTA Austria: closes 8 Jan",
+   "voice": "ISTA in Austria closes on the eighth of January."
+  },
+  {
+   "selector": ".items > .item:nth-child(2)",
+   "caption": "2. Cryo-EM protein PhD, Umeå Sweden: closes 10 Jan",
+   "voice": "Umeå's cryo E M PhD closes on the tenth of January."
+  },
+  {
+   "selector": ".items > .item:nth-child(3)",
+   "caption": "3. Darwin microbiology PhD, Birmingham UK: closes 15 Jan",
+   "voice": "Birmingham's Darwin studentship in microbiology closes on the fifteenth of January. Email a supervisor first."
+  },
+  {
+   "selector": ".items > .item:nth-child(4)",
+   "caption": "4. Human neuroscience PhD, VU Amsterdam: closes 31 Jan",
+   "voice": "VU Amsterdam, human neurons. Closes on the thirty first of January."
+  },
+  {
+   "selector": ".items > .item:nth-child(5)",
+   "caption": "5. IMPRS microbial life, Marburg Germany: closes 31 Jan",
+   "voice": "Max Planck in Marburg. Also the thirty first."
+  },
+  {
+   "selector": ".bottom",
+   "caption": "Apply first: ISTA (8 Jan), then Umeå (10 Jan).",
+   "voice": "So, ISTA and Umeå first. Links are in the description."
+  },
+  {
+   "selector": "FULL",
+   "caption": "Save this for your application season.",
+   "voice": "Save this for your application season."
+  }
+ ],
+ "youtube": {
+  "title": "Funded PhD in neuroscience and microbiology: 5 openings closing in January #Shorts",
+  "description": "Five funded PhD openings in neuroscience, microbiology and biochemistry.\nAll of them close in January 2027.\n\nIn this Short:\n1. Why ISTA and IMPRS Marburg let you choose your lab later\n2. PhD programme, ISTA, Austria: closes 8 January 2027, 3:00 PM CET\n3. PhD in biophysical chemistry (cryo-EM), Umea University, Sweden: closes 10 January 2027\n4. Darwin Trust microbiology PhD, University of Birmingham, UK: closes 15 January 2027\n5. PhD in human neuroscience, VU Amsterdam, Netherlands: closes 31 January 2027\n6. IMPRS Principles of Microbial Life, Marburg, Germany: closes 31 January 2027\n\nOfficial links:\n1. ISTA PhD programme (deadline 8 January 2027)\nhttps://phd.ista.ac.at/phd-application-admission/\n2. Umea University, PhD in biophysical chemistry (deadline 10 January 2027)\nhttps://www.umu.se/en/work-with-us/open-positions/phd-position-in-chemistry-with-a-specialization-in-biophysical-chemistry_997206/\n3. Darwin Trust of Edinburgh PhD studentships, University of Birmingham (deadline 15 January 2027)\nhttps://www.birmingham.ac.uk/study/scholarships-funding/darwin-trust-of-edinburgh-phd-studentships-in-microbiology\n4. VU Amsterdam, PhD in human neuroscience (deadline 31 January 2027)\nhttps://workingat.vu.nl/vacancies/phd-position-in-human-neuroscience-neuromodulation-of-human-pyramidal-neurons-amsterdam-1366138\n5. IMPRS Principles of Microbial Life, Marburg (deadline 31 January 2027)\nhttps://imprs-marburg.mpg.de/3496/Selection-and-admission\n\nDeadlines are as listed on the official pages on 16 December 2026. Always check the ad before applying.\n\nSave this for your application season.\n\nWebsite: https://theadmitbuddy.com\nWhatsApp: https://wa.me/919352202643\nFree call: https://topmate.io/the_admit_buddy\n\nThe Admit Buddy helps students get funded PhD and Masters admits in the US, Europe, Australia, Singapore and beyond.\n\n#Shorts #FundedPhD #PhDAbroad #StudyAbroad #PhDinGermany #IndianStudents #ScholarshipsForIndianStudents #Neuroscience"
+ }
+}
