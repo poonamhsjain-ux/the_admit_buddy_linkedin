@@ -8,7 +8,7 @@ scholarships and application guides. Keep the order so countries and levels rota
 - [x] What a German PhD contract actually pays (TV-L E13, 50% to 100% contracts, net vs gross)
 - [x] How DAAD scholarships actually work (research grants vs study scholarships, who can apply, when)
 - [x] What "funded" means in a US PhD offer (tuition waiver, stipend, TA vs RA, fees)
-- [ ] Australia Research Training Program (RTP) scholarships: what they cover and how universities award them
+- [x] Australia Research Training Program (RTP) scholarships: what they cover and how universities award them
 - [ ] Singapore: NUS and NTU research scholarships for PhD, and the Singapore International Graduate Award (SINGA)
 - [ ] Erasmus Mundus Joint Masters: what the scholarship covers and how selection works
 - [ ] US funded PhD vs funded Masters: who pays what, and why Masters funding is rare
