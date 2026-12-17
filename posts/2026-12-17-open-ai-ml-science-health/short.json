@@ -1,0 +1,54 @@
+{
+ "kicker": "Funded AI PhDs",
+ "scenes": [
+  {
+   "selector": "FULL",
+   "caption": "5 funded AI and ML doctoral openings for science and health",
+   "voice": "Five funded doctoral openings in A I and machine learning for science and health. All closing in January."
+  },
+  {
+   "selector": ".tip",
+   "caption": "KTH hires you on one project. Edinburgh and Cedars-Sinai admit a cohort.",
+   "voice": "Here's the thing. KTH hires you as a salaried employee on one project. Edinburgh and Cedars Sinai admit a cohort... so show fit with the whole programme."
+  },
+  {
+   "selector": ".items > .item:nth-child(1)",
+   "caption": "1. Sussex AI PhD studentship, UK: closes 5 Jan",
+   "voice": "Sussex A I studentships close on the fifth of January."
+  },
+  {
+   "selector": ".items > .item:nth-child(2)",
+   "caption": "2. ML for cancer genomics, KTH Sweden: closes 7 Jan",
+   "voice": "K T H, machine learning for cancer genomics. Closes on the seventh of January."
+  },
+  {
+   "selector": ".items > .item:nth-child(3)",
+   "caption": "3. Physics-informed ML, KTH Sweden: closes 7 Jan",
+   "voice": "And K T H's physics informed modelling role? Also the seventh."
+  },
+  {
+   "selector": ".items > .item:nth-child(4)",
+   "caption": "4. Biomedical AI PhD, Edinburgh UK: closes 20 Jan",
+   "voice": "Edinburgh's biomedical A I programme closes on the twentieth of January. Open to all nationalities."
+  },
+  {
+   "selector": ".items > .item:nth-child(5)",
+   "caption": "5. Health AI PhD, Cedars-Sinai USA: closes 31 Jan",
+   "voice": "Cedars Sinai's health A I PhD closes on the thirty first of January."
+  },
+  {
+   "selector": ".bottom",
+   "caption": "Apply first: Sussex (5 Jan), then both KTH roles (7 Jan).",
+   "voice": "So, Sussex first, then K T H. Links are in the description."
+  },
+  {
+   "selector": "FULL",
+   "caption": "Book a free call with us.",
+   "voice": "Book a free call with us."
+  }
+ ],
+ "youtube": {
+  "title": "Funded PhD in AI and machine learning for health: 5 openings closing in January #Shorts",
+  "description": "Five funded doctoral openings in AI and machine learning for science and health.\nAll of them close in January 2027.\n\nIn this Short:\n1. Why KTH hires you on one project while Edinburgh and Cedars-Sinai admit a cohort\n2. Sussex AI PhD studentships, University of Sussex, UK: closes 5 January 2027, 23:59 GMT\n3. Doctoral student in machine learning for cancer genomics, KTH, Sweden: closes 7 January 2027\n4. Doctoral student (licentiate) in physics-informed and data-driven modelling, KTH, Sweden: closes 7 January 2027\n5. UKRI AI CDT in Biomedical Innovation (AI4BI), University of Edinburgh, UK: closes 20 January 2027, 13:00 UK time\n6. PhD in Health Artificial Intelligence, Cedars-Sinai Health Sciences University, USA: closes 31 January 2027\n\nOfficial links:\n1. Sussex AI PhD studentships (deadline 5 January 2027)\nhttps://www.sussex.ac.uk/study/fees-funding/phd-funding/view/1807-Sussex-AI-PhD-studentships\n2. KTH, machine learning for cancer genomics (deadline 7 January 2027)\nhttps://kth.se/lediga-jobb/992716?l=en\n3. KTH, physics-informed and data-driven modelling (deadline 7 January 2027)\nhttps://kth.se/lediga-jobb/991500?l=en\n4. Edinburgh AI4BI CDT, how to apply (deadline 20 January 2027)\nhttps://ai4bi-cdt.ed.ac.uk/join-our-cdt/how-to-apply\n5. Cedars-Sinai PhD in Health AI, admission (deadline 31 January 2027)\nhttps://www.cedars-sinai.edu/health-sciences-university/education/programs/graduate-school/phd-in-health-artificial-intelligence/admission\n\nDeadlines are as listed on the official pages on 17 December 2026. Always check the ad before applying.\n\nBook a free call with us.\n\nWebsite: https://theadmitbuddy.com\nWhatsApp: https://wa.me/919352202643\nFree call: https://topmate.io/the_admit_buddy\n\nThe Admit Buddy helps students get funded PhD and Masters admits in the US, Europe, Australia, Singapore and beyond.\n\n#Shorts #FundedPhD #PhDAbroad #StudyAbroad #IndianStudents #ScholarshipsForIndianStudents #PhDinUSA #MachineLearning"
+ }
+}
