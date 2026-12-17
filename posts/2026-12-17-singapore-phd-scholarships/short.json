@@ -1,0 +1,49 @@
+{
+ "kicker": "PhD in Singapore",
+ "scenes": [
+  {
+   "selector": "FULL",
+   "caption": "Think a Singapore PhD stipend is the same for everyone?",
+   "voice": "Okay. Think a Singapore PhD scholarship pays everyone the same? It doesn't."
+  },
+  {
+   "selector": ".tip",
+   "caption": "International PhD at NUS and NTU: S$3,000 a month",
+   "voice": "Here's the thing. It depends on your passport. International PhD scholars at N U S and N T U get three thousand Singapore dollars a month... plus teaching duties."
+  },
+  {
+   "selector": ".items > .item:nth-child(1)",
+   "caption": "1. A*STAR SINGA: bond-free",
+   "voice": "Science or engineering? Start with A star's SINGA award. It's bond-free."
+  },
+  {
+   "selector": ".items > .item:nth-child(3)",
+   "caption": "3. NTU: tick the scholarship in your application",
+   "voice": "At N T U, the scholarship isn't automatic. You have to ask for it in your admission application."
+  },
+  {
+   "selector": ".items > .item:nth-child(4)",
+   "caption": "4. SUTD PhD Fellowship: S$3,100 a month",
+   "voice": "S U T D's PhD Fellowship? Three thousand one hundred Singapore dollars a month."
+  },
+  {
+   "selector": ".items > .item:nth-child(6)",
+   "caption": "6. ICA Student's Pass: S$45 fee",
+   "voice": "Oh, and the Student's Pass. Apply two to three months before you start. Fee, forty five Singapore dollars."
+  },
+  {
+   "selector": ".bottom",
+   "caption": "SINGA first, then the NUS and NTU pages.",
+   "voice": "Where to start? SINGA first, then N U S and N T U. Links are in the description."
+  },
+  {
+   "selector": "FULL",
+   "caption": "Book a free call with us.",
+   "voice": "Book a free call with us. And follow The Admit Buddy."
+  }
+ ],
+ "youtube": {
+  "title": "PhD scholarship in Singapore: what international students get paid #Shorts",
+  "description": "A Singapore PhD stipend is not the same for everyone.\nHere are the six official pages to bookmark before you apply.\n\nIn this Short:\n1. Why the stipend depends on your passport (S$3,000 a month for international PhD scholars at NUS and NTU)\n2. A*STAR SINGA (bond-free)\n3. NTU Research Scholarship (not automatic: ask for it in your application)\n4. SUTD PhD Fellowship (S$3,100 a month for international students)\n5. ICA Student's Pass (apply 2 to 3 months ahead, S$45 fee)\n6. Where to start\n\nAll six pages:\n1. A*STAR SINGA\nhttps://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa\n2. NUS Research Scholarship\nhttps://nusgs.nus.edu.sg/scholarships/nus-research-scholarship\n3. NTU Research Scholarship\nhttps://ntu.edu.sg/admissions/graduate/financialmatters/scholarships/rss\n4. SUTD graduate scholarships\nhttps://www.sutd.edu.sg/admissions/graduate/scholarship\n5. SMU Research Scholarship\nhttps://graduatestudies.smu.edu.sg/phd/awards-funding/scholarships\n6. ICA Student's Pass for universities\nhttps://www.ica.gov.sg/reside/STP/apply/ihl\n\nFigures from the official NUS, NTU, SUTD and ICA pages, checked 17 December 2026. Stipend rates shown are for international PhD students and took effect from 1 January 2026.\n\nBook a free call with us.\n\nWebsite: https://theadmitbuddy.com\nWhatsApp: https://wa.me/919352202643\nFree call: https://topmate.io/the_admit_buddy\n\nThe Admit Buddy helps students get funded PhD and Masters admits in the US, Europe, Australia, Singapore and beyond.\n\n#Shorts #StudyInSingapore #PhDAbroad #FundedPhD #StudyAbroad #IndianStudents #ScholarshipsForIndianStudents #SingaporePhD"
+ }
+}
