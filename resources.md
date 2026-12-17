@@ -8,7 +8,7 @@ dead, paywalled or no longer free. Exactly 6 items per post. Countries rotate.
 - [x] Official scholarship portals by country (Study in Australia, Singapore MOE/A*STAR, EducationUSA, Study in Holland, Study in Sweden, Campus France)
 - [x] US funded PhD and Masters search tools (EducationUSA, NSF GRFP, department pages, Fulbright-Nehru)
 - [ ] Australia: where to find research scholarships (university scholarship pages, Study Australia, Australia Awards)
-- [ ] Singapore: official pages for NUS, NTU, SMU, SUTD graduate admissions and A*STAR scholarships
+- [x] Singapore: official pages for NUS, NTU, SMU, SUTD graduate admissions and A*STAR scholarships
 - [ ] Free IELTS, TOEFL, PTE and Duolingo English Test prep from the test makers
 - [ ] Scholarship databases that are actually free (DAAD database, Erasmus Mundus catalogue, Study in Holland, Study in Denmark)
 - [ ] Free CV and SOP guides from university career centres (US, UK, Australia, Singapore)
