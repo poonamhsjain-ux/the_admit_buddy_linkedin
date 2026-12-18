@@ -10,7 +10,7 @@ scholarships and application guides. Keep the order so countries and levels rota
 - [x] What "funded" means in a US PhD offer (tuition waiver, stipend, TA vs RA, fees)
 - [x] Australia Research Training Program (RTP) scholarships: what they cover and how universities award them
 - [ ] Singapore: NUS and NTU research scholarships for PhD, and the Singapore International Graduate Award (SINGA)
-- [ ] Erasmus Mundus Joint Masters: what the scholarship covers and how selection works
+- [x] Erasmus Mundus Joint Masters: what the scholarship covers and how selection works
 - [ ] US funded PhD vs funded Masters: who pays what, and why Masters funding is rare
 - [ ] Australia Awards and Destination Australia: who is eligible (official pages only)
 - [ ] What a strong cold email to a professor contains (and the 5 things that get it ignored)

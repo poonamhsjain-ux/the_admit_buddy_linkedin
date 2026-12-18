@@ -129,7 +129,8 @@ the content. Keep the structure:
   if it needs 4 lines or has long words. Pattern: "<TOPIC> IN <COUNTRY>: <N> <THINGS>".
 - .badge: the single most striking VERIFIED number (b1, max about 5 characters, e.g.
   "S$3K", "15 JAN", "6", "£524") with a 2-line label in b2. If there is no number, use
-  the count of items ("6" / "OFFICIAL PAGES").
+  the count of items ("6" / "OFFICIAL PAGES"). For a 6+ character number ("€1,400") or a
+  long label, use <div class="badge s"> so nothing is clipped.
 - .lead: one bold non-obvious takeaway plus one sentence (max 2 lines).
 - table: header row (th "#", th for the item column, th class="r" for the key fact),
   then 5 or 6 rows. Each row: td class="n" number; td with .nm (name, one line) and .det
