@@ -1,0 +1,43 @@
+/* The Admit Buddy: THE image style for every post (Design B, chosen by Puja 17 Dec 2026).
+   1080x1080. Bold uppercase Oswald headline with one red phrase, a red circle badge with the
+   single most striking number, a red-ruled lead line, a numbered table of 5 or 6 rows
+   (name + one detail line on the left, the key fact big and red on the right), and a black
+   footer with website, WhatsApp and the brand. Template: tools/list-template.html. */
+@font-face { font-family: "Oswald"; src: url("fonts/Oswald.ttf"); font-weight: 200 700; }
+@font-face { font-family: "Inter"; src: url("fonts/Inter.ttf"); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1080px; }
+body { font-family: "Inter", "Noto Color Emoji", sans-serif; background: #ffffff; color: #111; }
+.canvas { width: 1080px; height: 1080px; display: flex; flex-direction: column; overflow: hidden; padding: 38px 44px 0; }
+.emo { font-family: "Noto Color Emoji"; }
+
+/* Headline + badge */
+.top { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; }
+.title { font-family: "Oswald", sans-serif; font-weight: 700; font-size: 76px; line-height: 0.95; text-transform: uppercase; letter-spacing: 0.5px; }
+.title.s { font-size: 66px; }   /* use when the title needs 4 lines or long words */
+.title .hl { color: #C0392B; }
+.badge { flex: none; width: 170px; height: 170px; border-radius: 50%; background: #C0392B; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-family: "Oswald"; font-weight: 700; line-height: 1; padding: 10px; }
+.badge .b1 { font-size: 60px; }
+.badge .b2 { font-size: 18px; letter-spacing: 1px; margin-top: 4px; }
+
+/* Lead line (the one non-obvious takeaway) */
+.lead { margin-top: 14px; font-size: 22px; line-height: 1.35; color: #444; border-left: 6px solid #C0392B; padding-left: 14px; }
+.lead b { color: #111; }
+
+/* Numbered table */
+table { width: 100%; border-collapse: separate; border-spacing: 0 9px; margin-top: 14px; }
+th { text-align: left; font-family: "Oswald"; font-weight: 600; font-size: 19px; letter-spacing: 1px; text-transform: uppercase; color: #777; padding: 0 16px; }
+th.r { text-align: right; }
+td { background: #f3f5fa; padding: 14px 16px; font-size: 21px; vertical-align: middle; }
+td.n { border-radius: 10px 0 0 10px; font-family: "Oswald"; font-weight: 700; font-size: 34px; color: #1f3a8a; width: 64px; text-align: center; }
+td:last-child { border-radius: 0 10px 10px 0; }
+td .nm { font-weight: 800; font-size: 23px; line-height: 1.2; }
+td .det { font-size: 16.5px; color: #555; margin-top: 3px; line-height: 1.3; }
+td.amt { font-family: "Oswald"; font-weight: 700; font-size: 30px; color: #C0392B; white-space: nowrap; text-align: right; width: 230px; line-height: 1.05; }
+td.amt small { display: block; font-family: "Inter"; font-weight: 600; font-size: 14px; color: #777; margin-top: 2px; }
+td.amt.ok { color: #1e6b3a; }
+
+/* Footer */
+.spacer { flex: 1; }
+.foot { margin: 0 -44px; background: #111; color: #fff; padding: 16px 44px; display: flex; justify-content: space-between; align-items: center; font-size: 19px; }
+.foot .r { font-family: "Oswald"; font-weight: 600; font-size: 24px; letter-spacing: 1px; color: #ffc857; }

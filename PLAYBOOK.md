@@ -99,7 +99,7 @@ Every post, morning and evening, must be purely informative and list-based:
 - Every point must teach something concrete and verified (a number, a rule, a step, a
   source). Cut any line that is only tone or filler.
 
-## Two post types, alternating: explainer, resource
+## Morning post: alternate the two backlogs
 
 Queued posts first: if a folder posts/queued-* exists, take the alphabetically
 first, git mv it to posts/<today>-<slug>, re-check it against the rules
@@ -108,33 +108,57 @@ first, git mv it to posts/<today>-<slug>, re-check it against the rules
 Queued posts are MORNING posts unless the folder name is queued-open-*, which are EVENING.
 
 Otherwise (MORNING slot) look at the most recent MORNING post folder (ignore queued-* and
-every folder containing "-open-") and the stylesheet its image.html links:
-- square.css               -> today is a RESOURCE post (handwritten.css, resources.md)
-- handwritten.css or meme.css -> today is an EXPLAINER post (square.css, topics.md)
-With no previous post, today is an EXPLAINER. Meme posts are discontinued: never make one.
+every folder containing "-open-"). Read the kind from its image.html line
+<meta name="kind" content="...">:
+- process or visa            -> today use resources.md (information or deadlines list)
+- information or deadlines   -> today use topics.md (process explainer or visa/rule change)
+Older posts have no kind line: square.css counts as process, handwritten.css or meme.css
+counts as information. With no previous post, use topics.md. Never make a meme post.
+Take the first unchecked item in that backlog and tick it after posting. Set the kind
+line from the item: deadline items -> deadlines, visa/rule items -> visa, resource lists ->
+information, explainers -> process.
 
-### Explainer posts (square infographic, 1080x1080, tools/square.css)
-Topics from topics.md (first unchecked, then tick it).
-Image: kicker line, big Playfair italic title with one red highlighted phrase, starburst,
-4 coloured section cards with header bars, check/cross icons, one small comparison table
-or chart, a full-width "How to do it" card, a dark bottom banner with a two-line takeaway,
-and a red hashtag bar ending with "The Admit Buddy".
+## Image: ONE style for every post (tools/list.css, "Design B", chosen by Puja 17 Dec 2026)
 
-### Resource posts (handwritten style, 1080x1080, tools/handwritten.css)
-Topics from resources.md (first unchecked, then tick it).
-Match style-references/free-certified-courses-handwritten.png: calm, big text, lots of space.
-Exactly 6 items, each free. Short names only (one line, about 30 characters max).
-NO URLs on the image: full links go in the caption only.
-Layout: underlined title with one blue phrase, a one-line subtitle of sources separated by
-dots, a red tip box (2 to 3 lines that teach something non-obvious), 6 numbered items with
-large square number boxes (58px, number 36px) and item names at about 37px, an uppercase
-outlined badge on the right starting with a check mark ("✓ FREE", "✓ PHD FILTER", or a
-deadline/amount), and a black "Suggested order" box at the bottom, sig "The Admit Buddy".
-Caption: numbered list, each item one line plus its full https link on its own
-line, a "where to start" block, one tip, the CTA and the links block.
-These posts drive saves and reshares; keep the image useful on its own.
+Every post, morning and evening, uses tools/list.css. Do NOT use square.css, handwritten.css
+or meme.css any more. Reference: style-references/mock-b/image.png.
+Start from tools/list-template.html: copy it to posts/<folder>/image.html and replace
+the content. Keep the structure:
+- <meta name="kind" content="openings|information|deadlines|process|visa">.
+- .title: 3 lines, uppercase, one phrase in <span class="hl"> (red). Use class "title s"
+  if it needs 4 lines or has long words. Pattern: "<TOPIC> IN <COUNTRY>: <N> <THINGS>".
+- .badge: the single most striking VERIFIED number (b1, max about 5 characters, e.g.
+  "S$3K", "15 JAN", "6", "£524") with a 2-line label in b2. If there is no number, use
+  the count of items ("6" / "OFFICIAL PAGES").
+- .lead: one bold non-obvious takeaway plus one sentence (max 2 lines).
+- table: header row (th "#", th for the item column, th class="r" for the key fact),
+  then 5 or 6 rows. Each row: td class="n" number; td with .nm (name, one line) and .det
+  (one detail line); td class="amt" with the key fact (max about 12 characters) and an
+  optional <small> unit line. Add class "ok" to the amt cell for positive facts in green
+  ("Free", "Bond-free", "No fee").
+  Column headers by kind: information "Scholarship / page" + "Key fact"; deadlines
+  "Scholarship" + "Deadline"; openings "Position" + "Closes"; process "Step" + "When";
+  visa "Rule" + "From".
+- .foot: keep exactly as in the template (website, WhatsApp, "Links in caption", brand).
+- No URLs on the image. Full links go in the caption.
+Then render with tools/render.py and look at it: no row may wrap to a third line, no
+empty band bigger than about 120px above the footer (add a 6th row or use "title s"
+spacing instead), nothing clipped.
 
-### Evening openings posts (handwritten style, 1080x1080, tools/handwritten.css)
+### Information and deadlines posts (resources.md)
+Exactly 6 items, each free and official. Caption: one-line hook, numbered list (each item one
+line with its key fact, plus its full https link on its own line), a "Where to start" line,
+"Figures as listed on the official pages on <date>.", the CTA, the links block, hashtags.
+Deadlines: each date exactly as the official page states it today; drop anything closing
+in under 7 days or with no stated date.
+
+### Process explainers and visa/rule changes (topics.md)
+5 or 6 numbered steps or rules. Caption: one-line hook, numbered steps (each one line plus
+one supporting line), the official source links, the CTA, the links block, hashtags.
+Visa/rule posts: only from government pages or press releases, each rule with the date it
+takes effect; if nothing new is confirmed today, take the next topics.md item instead.
+
+### Evening openings posts (tools/list.css, kind "openings")
 EVENING slot only. Subject of the day and sources are in openings.md (by IST weekday).
 - Exactly 6 openings when 6 can be verified, otherwise 5. Fewer than 5 verified: do not post,
   log "failed: fewer than 5 verified openings" and tell Puja.
@@ -146,18 +170,17 @@ EVENING slot only. Subject of the day and sources are in openings.md (by IST wee
   "until filled": leave it out.
 - Mix: at least 3 countries, at most 2 openings from one country, Masters and PhD where the
   subject allows. Do not repeat an opening that appears in any earlier -open- post.md.
-- Image: same layout as a resource post. Title like "6 funded PhD openings in <subject>" with
-  the subject in blue, byline = countries separated by dots, red tip box = one non-obvious
-  thing about applying to these (2 to 3 lines), each item a short name ("PhD, battery
-  materials, KTH", about 30 characters) with a badge showing the deadline ("CLOSES 15 JAN").
-  Black bottom box: "Apply first:" the two closest deadlines. No URLs on the image.
+- Image: tools/list.css (see "Image: ONE style"). Title like "FUNDED PHD OPENINGS IN
+  <SUBJECT>: 6 POSITIONS" with the subject in red; badge = the earliest deadline ("5 JAN" /
+  "FIRST TO CLOSE"); lead = one non-obvious thing about applying to these; each row: .nm
+  short position name, .det "Institution, Country", amt = deadline ("15 JAN"). No URLs.
 - Caption: one-line hook, then per opening: a numbered line (position, institution, country),
   a line "Funding:" (only what the ad states), a line "Needs:" (2 to 3 key requirements from
   the ad), a line "Deadline: <date>" and the official https link on its own line. Then
   "Deadlines are as listed on the official pages on <today's date>. Always check the ad
   before applying.", the CTA line, the links block and hashtags. Can run to 2,800 characters.
 - Short: hook (how many openings, the subject), then the tip, then up to 5 item scenes with
-  the deadline spoken ("closes on the fifteenth of January"), then ".bottom", then the CTA.
+  the deadline spoken ("closes on the fifteenth of January"), then the CTA.
   YouTube title pattern: "Funded PhD openings in <subject>: <n> positions, deadlines in
   <month> #Shorts". Description lists every opening with its deadline and official link.
 - After posting, add each opening to openings-log.csv (date,title,institution,country,deadline,url).
@@ -165,18 +188,16 @@ EVENING slot only. Subject of the day and sources are in openings.md (by IST wee
 ### Meme posts: DISCONTINUED (17 Dec 2026)
 Do not make meme posts. memes.md and tools/meme.css are kept only as history.
 
-## Brand style (Skill House, matches Instagram)
+## Brand style
 
-Cream background #faf8f4, Playfair Display bold italic headings, Inter body,
-red #C0392B for highlights, thin ink border frame, starburst accent, no watermark,
-no photo of Puja. Fonts are in tools/fonts/ and loaded with @font-face, so every run
-renders the same.
+White background, Oswald bold uppercase headlines, Inter body, red #C0392B for highlights,
+navy #1f3a8a numbers, black footer with gold brand name. No watermark, no photo of Puja.
+Fonts are in tools/fonts/ and loaded with @font-face, so every run renders the same.
 
 ## Image build steps
 
-1. Create posts/<YYYY-MM-DD>-<slug>/image.html linking ../../tools/<style>.css.
-   Use the latest post of the same type as the layout reference (if none, write it
-   from the classes in the CSS file).
+1. Copy tools/list-template.html to posts/<folder>/image.html and fill it in
+   (see "Image: ONE style for every post").
 2. Render: python3 tools/render.py posts/<folder>/image.html posts/<folder>/image.png
    (2160x2160 PNG). If it reports OVERFLOW, cut text. If playwright is missing:
    pip install --break-system-packages playwright && python3 -m playwright install chromium
@@ -216,9 +237,9 @@ push, tell Puja, and do not retry more than once.
 Same shape as the reference. 7 to 9 scenes:
 - First scene "FULL": the hook (the misconception the post opens with).
 - One scene per section of the image, in reading order, using CSS selectors from
-  image.html. Explainer posts: ".top", ".grid > .card:nth-child(1)" to "(4)",
-  ".canvas > .card.light", ".banner". Resource posts: ".tip", ".items > .item:nth-child(N)"
-  (group to at most 5 item scenes; pick the strongest items), ".bottom".
+  image.html (tools/list.css layout): ".top", ".lead", then rows "table tr:nth-child(N)"
+  with N = 2 to 7 (row 1 is the header; use at most 5 row scenes, pick the strongest),
+  then ".foot" for the CTA scene if useful.
 - Last scene "FULL": the CTA ("Save this...", "Book a free call...", or "Follow The Admit Buddy").
 - "kicker": 2 to 4 words, e.g. "PhD in Germany", "Free resources", "Funded Masters".
 
@@ -280,6 +301,7 @@ and open them with Read: the highlighted section must match the caption, nothing
 - posts/queued-*: finished posts to publish next, ahead of the backlog
 - posted.csv: log
 - style-references/: drop the brand's best-performing images here; look at them before designing
-- tools/: render.py, bold.py, square.css, handwritten.css, meme.css, fonts/
+- tools/: render.py, bold.py, list.css + list-template.html (the only image style), fonts/
+  (square.css, handwritten.css, meme.css are retired, kept for old posts)
 - tools/short/: make_short.py (image to narrated YouTube Short), requirements.txt
 - posts/<folder>/short.json and video.mp4: the YouTube Short for that post
