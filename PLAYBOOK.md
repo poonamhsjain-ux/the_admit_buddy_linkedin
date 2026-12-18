@@ -6,7 +6,7 @@ stores the image in this repo, schedules it on Buffer on the LinkedIn company pa
 
 | Slot | Post time (IST) | Run starts (IST) | What |
 |---|---|---|---|
-| MORNING | 07:00 | about 05:45 | Admissions information: the explainer / resource / meme rotation below |
+| MORNING | 07:00 | about 05:45 | Admissions information: the explainer / resource rotation below (informative, list-based only) |
 | EVENING | 21:00 | about 18:40 | New openings: funded Masters, PhD positions and scholarships with deadlines and requirements (see "Evening openings posts") |
 
 The run's prompt says which slot it is. "<slot time>" below means 07:00 for MORNING and
@@ -75,7 +75,19 @@ Never post to channel 6b18c63b5ead0a865d65d0c7 (Puja's personal profile) from th
   #IndianStudents #DAAD
 - Length: 1,000 to 2,200 characters.
 
-## Three post types, rotating: explainer, resource, meme
+## Content rule: ONLY informative posts, built on lists (set by Puja, 17 Dec 2026)
+
+Every post, morning and evening, must be purely informative and list-based:
+- No memes, no jokes, no humour formats, no stories, no opinion pieces.
+- The caption is built on numbered lists: after a one-line hook, the body is numbered
+  points (facts, steps, requirements, resources, deadlines), each one short line plus,
+  where useful, one supporting line or an official link. At most one short paragraph
+  outside the lists (the hook), plus the CTA line, the links block and hashtags.
+- The image is a list too: numbered items, cards with bullet points, or a table.
+- Every point must teach something concrete and verified (a number, a rule, a step, a
+  source). Cut any line that is only tone or filler.
+
+## Two post types, alternating: explainer, resource
 
 Queued posts first: if a folder posts/queued-* exists, take the alphabetically
 first, git mv it to posts/<today>-<slug>, re-check it against the rules
@@ -85,10 +97,9 @@ Queued posts are MORNING posts unless the folder name is queued-open-*, which ar
 
 Otherwise (MORNING slot) look at the most recent MORNING post folder (ignore queued-* and
 every folder containing "-open-") and the stylesheet its image.html links:
-- square.css      -> today is a RESOURCE post (handwritten.css, resources.md)
-- handwritten.css -> today is a MEME post (meme.css, memes.md)
-- meme.css        -> today is an EXPLAINER post (square.css, topics.md)
-With no previous post, today is an EXPLAINER.
+- square.css               -> today is a RESOURCE post (handwritten.css, resources.md)
+- handwritten.css or meme.css -> today is an EXPLAINER post (square.css, topics.md)
+With no previous post, today is an EXPLAINER. Meme posts are discontinued: never make one.
 
 ### Explainer posts (square infographic, 1080x1080, tools/square.css)
 Topics from topics.md (first unchecked, then tick it).
@@ -139,24 +150,8 @@ EVENING slot only. Subject of the day and sources are in openings.md (by IST wee
   <month> #Shorts". Description lists every opening with its deadline and official link.
 - After posting, add each opening to openings-log.csv (date,title,institution,country,deadline,url).
 
-### Meme posts (1080x1080, tools/meme.css)
-Topics from memes.md (first unchecked, then tick it). Look at style-references/meme-ref-*.png
-for the tone and style-references/meme-sample-chat/image.html for the build.
-Formats (pick the one the backlog item names):
-- chat: dark phone chat screenshot (.canvas.chat, .bar, .wall, .msg.in / .msg.out with a
-  .t timestamp, ".msg.out.small" for "..."). 5 to 8 messages, punchline last. Contact
-  names are generic roles only ("Mummy", "Professor", "Friend", "Visa officer"), never a
-  real person.
-- timeline: "Day 1 / Day 10 / Year 4" style (.canvas.timeline, h1, 3 or 4 .row with
-  .when, .face (one emoji), .say). Each row its own colour with style="--c:#hex".
-- listmeme: rows "Label: value" with a flag or emoji (.canvas.listmeme, .top, .r with
-  .flag .k .v) and a dark punchline .panel (.big emoji, .line text).
-Text must be readable on a phone: chat text at least 30px, timeline text at least 32px.
-Caption (shorter, 500 to 1,200 characters): one-line setup that repeats the joke,
-then 3 to 5 short lines of the real, useful lesson behind it (verified if it has facts),
-then the CTA line, the links block and hashtags. Memes must still teach something.
-Humour rules: laugh at the process, never at a person, a university, a country or its
-people. No logos, no real names, no fake figures presented as facts.
+### Meme posts: DISCONTINUED (17 Dec 2026)
+Do not make meme posts. memes.md and tools/meme.css are kept only as history.
 
 ## Brand style (Skill House, matches Instagram)
 
@@ -212,9 +207,6 @@ Same shape as the reference. 7 to 9 scenes:
   image.html. Explainer posts: ".top", ".grid > .card:nth-child(1)" to "(4)",
   ".canvas > .card.light", ".banner". Resource posts: ".tip", ".items > .item:nth-child(N)"
   (group to at most 5 item scenes; pick the strongest items), ".bottom".
-  Meme posts: chat ".wall > .msg:nth-child(N)" (one scene per message or pair), timeline
-  ".row:nth-of-type(N)", listmeme ".top > .r:nth-child(N)" then ".panel". Let the joke
-  land in the voice first, then one scene for the lesson.
 - Last scene "FULL": the CTA ("Save this...", "Book a free call...", or "Follow The Admit Buddy").
 - "kicker": 2 to 4 words, e.g. "PhD in Germany", "Free resources", "Funded Masters".
 
@@ -270,7 +262,7 @@ and open them with Read: the highlighted section must match the caption, nothing
 ## Files in this repo
 
 - PLAYBOOK.md (this file)
-- topics.md, resources.md, memes.md: MORNING backlogs, first unchecked item goes next
+- topics.md, resources.md: MORNING backlogs (memes.md is retired), first unchecked item goes next
 - openings.md: EVENING subject rotation and sources; openings-log.csv: every opening posted
 - posts/: one folder per post (post.md, image.html, image.png)
 - posts/queued-*: finished posts to publish next, ahead of the backlog

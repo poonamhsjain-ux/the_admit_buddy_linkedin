@@ -1,3 +1,5 @@
+# RETIRED 17 Dec 2026: meme posts are discontinued. Do not use this backlog.
+
 # Meme backlog (tools/meme.css)
 
 Take the first unchecked item, tick it when posted. Formats: chat, timeline, listmeme.
