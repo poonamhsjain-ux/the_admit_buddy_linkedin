@@ -35,3 +35,8 @@ scholarships and application guides. Keep the order so countries and levels rota
 - [ ] Your CV for a PhD or research Masters: what committees look for in the first 30 seconds
 - [ ] How to read a German PhD job ad (Stellenausschreibung, TV-L, Befristung, Kennziffer)
 - [ ] Post-study work rights compared: US OPT, UK Graduate Route, Australia 485, Germany 18 months
+
+## Visa and rule changes (check the government's own pages the same day; skip if nothing new)
+- [ ] Visa and rule changes this month: US (travel.state.gov, USCIS), UK (gov.uk), Australia (Home Affairs), Canada (IRCC), Germany (Auswaertiges Amt, Make it in Germany), Singapore (ICA, MOM)
+- [ ] Student visa fees and financial requirements in 2027: US, UK, Australia, Canada, Germany (official fee pages)
+- [ ] Post-study work rules in 2027: what changed and from when (official pages only)

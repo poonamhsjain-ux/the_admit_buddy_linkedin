@@ -18,3 +18,8 @@ dead, paywalled or no longer free. Exactly 6 items per post. Countries rotate.
 - [ ] Doctoral programs that pay a salary (Netherlands, Denmark, Sweden, Switzerland, Germany: official pages only)
 - [ ] Official pages for APS India, uni-assist and anabin (degree recognition for Germany)
 - [ ] Cost-of-living and fee calculators from official sources (Study Australia, EducationUSA, DAAD)
+
+## Deadline posts (list of 6 upcoming deadlines, each with official link and date as stated today)
+- [ ] January deadlines: fully funded Masters and PhD scholarships (Erasmus Mundus, DAAD, Australia Awards, Singapore, US fellowships)
+- [ ] February deadlines: scholarships and funded programmes closing next month
+- [ ] March deadlines: scholarships and funded programmes closing next month

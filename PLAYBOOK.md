@@ -79,6 +79,17 @@ Never post to channel 6b18c63b5ead0a865d65d0c7 (Puja's personal profile) from th
 
 Every post, morning and evening, must be purely informative and list-based:
 - No memes, no jokes, no humour formats, no stories, no opinion pieces.
+- Every post must be ONE of these five kinds, nothing else:
+  1. New openings: a list of funded jobs, PhD positions, funded Masters (evening slot).
+  2. Information: scholarships, funding, portals, resources (lists of 6).
+  3. Deadlines: upcoming application or scholarship deadlines, each with its official
+     link and the date as stated on the official page today.
+  4. Process explainers: how a step works (applications, SOP, LORs, tests, APS, offers,
+     enrollment), as numbered steps.
+  5. Visa and rule changes: new or changed visa, work-permit, fee or test rules, only
+     from the government's own page or press release, with the date it takes effect.
+  For kinds 3 and 5, search the official sources the same day; if nothing new is
+  confirmed, use the next backlog item instead of padding.
 - The caption is built on numbered lists: after a one-line hook, the body is numbered
   points (facts, steps, requirements, resources, deadlines), each one short line plus,
   where useful, one supporting line or an official link. At most one short paragraph
