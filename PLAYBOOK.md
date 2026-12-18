@@ -79,7 +79,8 @@ Never post to channel 6b18c63b5ead0a865d65d0c7 (Puja's personal profile) from th
 
 Every post, morning and evening, must be purely informative and list-based:
 - No memes, no jokes, no humour formats, no stories, no opinion pieces.
-- Every post must be ONE of these five kinds, nothing else:
+- Every post must be one of these five kinds, or a similar informative topic (for example
+  costs of living, intakes, test requirements, document checklists):
   1. New openings: a list of funded jobs, PhD positions, funded Masters (evening slot).
   2. Information: scholarships, funding, portals, resources (lists of 6).
   3. Deadlines: upcoming application or scholarship deadlines, each with its official
