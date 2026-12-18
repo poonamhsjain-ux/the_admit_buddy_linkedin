@@ -1,0 +1,33 @@
+{
+  "kicker": "Emailing professors",
+  "scenes": [
+    {"selector": "FULL",
+     "caption": "Every applicant who emails a professor.",
+     "voice": "Okay. Be honest. Have you sent this email?"},
+    {"selector": ".wall > .msg:nth-child(2)",
+     "caption": "Dear Professor, I am very interested in your work",
+     "voice": "Dear Professor, I am very interested in your work."},
+    {"selector": ".wall > .msg:nth-child(3)",
+     "caption": "CV, SOP and research plan attached",
+     "voice": "And of course... C V, S O P and research plan, all attached."},
+    {"selector": ".wall > .msg:nth-child(5)",
+     "caption": "Just following up on my previous email",
+     "voice": "A week later. Just following up on my previous email."},
+    {"selector": ".wall > .msg:nth-child(7)",
+     "caption": "Thank you for your interest.",
+     "voice": "Three weeks later... a reply! Thank you for your interest."},
+    {"selector": ".wall > .msg:nth-child(8)",
+     "caption": "Please apply through the official portal.",
+     "voice": "Please apply through the official portal."},
+    {"selector": "FULL",
+     "caption": "Not a rejection. An instruction. Apply.",
+     "voice": "Here's the thing. That's not a rejection. It's an instruction. In many programs, a committee decides through the portal. So apply."},
+    {"selector": "FULL",
+     "caption": "Text us on WhatsApp with your profile.",
+     "voice": "Not sure where to apply? Text us on WhatsApp. The link is in the description."}
+  ],
+  "youtube": {
+    "title": "Emailing professors for PhD: when the reply is \"apply through the portal\" #Shorts",
+    "description": "Three weeks of waiting, one follow-up, and a one-line reply. Every PhD and Masters applicant knows this chat.\n\nIn this Short:\n1. The first email to the professor\n2. CV, SOP and research plan attached\n3. The follow-up\n4. The reply: please apply through the official portal\n5. What it means: not a rejection, an instruction. In many programs a committee decides through the portal, so apply.\n\nThe chat is a joke. Always check each program's own page for how to apply.\n\nText us on WhatsApp with your profile and target country.\n\nWebsite: https://theadmitbuddy.com\nWhatsApp: https://wa.me/919352202643\nFree call: https://topmate.io/the_admit_buddy\n\nThe Admit Buddy helps students get funded PhD and Masters admits in Europe, the US, Australia, Singapore and beyond.\n\n#Shorts #PhDAbroad #MastersAbroad #StudyAbroad #FundedPhD #IndianStudents #ScholarshipsForIndianStudents #EmailingProfessors"
+  }
+}
